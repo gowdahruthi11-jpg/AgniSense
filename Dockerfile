@@ -32,9 +32,6 @@ COPY --from=builder /app/dist /usr/share/nginx/html
 # Copy custom reverse-proxy and routing configuration
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-EXPOSE 80
+EXPOSE 80 10000
 
-HEALTHCHECK --interval=30s --timeout=5s --start-period=5s --retries=3 \
-    CMD wget -qO- http://localhost/healthz || exit 1
-
-CMD ["nginx", "-g", "daemon off;"]
+CMD ["sh", "-c", "if [ -n \"$PORT\" ] && [ \"$PORT\" != \"80\" ]; then sed -i \"s/listen 80;/listen ${PORT};/g\" /etc/nginx/conf.d/default.conf; fi && nginx -g 'daemon off;'"]
