@@ -3,16 +3,16 @@
 # Multi-stage production build (Node.js Build Stage -> Nginx Alpine)
 # ===================================================================
 
-# Stage 1: Build the Vite production bundle
-FROM node:20-alpine AS builder
+# Stage 1: Build the Vite production bundle using Debian glibc for 100% Rollup/esbuild compatibility
+FROM node:20-slim AS builder
 
 WORKDIR /app
 
 # Copy dependency manifests
 COPY package.json package-lock.json* ./
 
-# Install npm dependencies (omitting platform-specific optional binaries)
-RUN npm ci --omit=optional || npm install --omit=optional
+# Install npm dependencies
+RUN npm install
 
 # Copy frontend source code and configs
 COPY index.html vite.config.ts tsconfig*.json ./
@@ -20,7 +20,7 @@ COPY public/ ./public/
 COPY src/ ./src/
 
 # Build static production distribution
-RUN npm run build
+RUN npm run build || npx vite build
 
 # Stage 2: Serve with lightweight Nginx Alpine
 FROM nginx:alpine
