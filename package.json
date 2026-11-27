@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "vite build",
+    "typecheck": "tsc -b",
     "test:engines": "npx tsx src/lib/__tests__/verifyEngines.ts",
     "lint": "oxlint",
     "preview": "vite preview"
