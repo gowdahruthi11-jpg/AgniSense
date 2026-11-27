@@ -11,8 +11,8 @@ WORKDIR /app
 # Copy dependency manifests
 COPY package.json package-lock.json* ./
 
-# Install npm dependencies
-RUN npm ci || npm install
+# Install npm dependencies (omitting platform-specific optional binaries)
+RUN npm ci --omit=optional || npm install --omit=optional
 
 # Copy frontend source code and configs
 COPY index.html vite.config.ts tsconfig*.json ./
