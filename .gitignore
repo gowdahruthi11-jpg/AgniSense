@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+backend/venv/
+backend/env/
+venv/
+env/
+
+# Production build output
+dist/
+build/
+.tmp/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Environment files & secrets
+.env
+.env.local
+.env.*.local
+*.log
+
+# Temporary and local IDE files
+src_backup_ui/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

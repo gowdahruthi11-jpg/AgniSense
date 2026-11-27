@@ -1,0 +1,397 @@
+{
+  "study_type": "multiclass_xgboost_global_feature_importance",
+  "ranking_metric": "mean_absolute_shap_value",
+  "model_version": "1.0.0",
+  "dataset_records_analyzed": 57,
+  "overall_ranked_features": [
+    {
+      "rank": 1,
+      "feature": "bright_differential",
+      "mean_abs_shap": 0.45934
+    },
+    {
+      "rank": 2,
+      "feature": "bright_t31",
+      "mean_abs_shap": 0.45682
+    },
+    {
+      "rank": 3,
+      "feature": "frp",
+      "mean_abs_shap": 0.25137
+    },
+    {
+      "rank": 4,
+      "feature": "facility_distance_km",
+      "mean_abs_shap": 0.17192
+    },
+    {
+      "rank": 5,
+      "feature": "longitude",
+      "mean_abs_shap": 0.14398
+    },
+    {
+      "rank": 6,
+      "feature": "latitude",
+      "mean_abs_shap": 0.01816
+    },
+    {
+      "rank": 7,
+      "feature": "is_within_facility",
+      "mean_abs_shap": 0.01611
+    },
+    {
+      "rank": 8,
+      "feature": "bright_ti4",
+      "mean_abs_shap": 0.00905
+    },
+    {
+      "rank": 9,
+      "feature": "night_ratio",
+      "mean_abs_shap": 0.00802
+    },
+    {
+      "rank": 10,
+      "feature": "confidence_encoded",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 11,
+      "feature": "daynight_encoded",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 12,
+      "feature": "persistence_7d",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 13,
+      "feature": "persistence_30d",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 14,
+      "feature": "baseline_deviation",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 15,
+      "feature": "land_cover_code",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "per_class_ranked_features": {
+    "GAS_FLARE": [
+      {
+        "rank": 1,
+        "feature": "facility_distance_km",
+        "mean_abs_shap": 0.6414
+      },
+      {
+        "rank": 2,
+        "feature": "bright_t31",
+        "mean_abs_shap": 0.51955
+      },
+      {
+        "rank": 3,
+        "feature": "longitude",
+        "mean_abs_shap": 0.23167
+      },
+      {
+        "rank": 4,
+        "feature": "bright_differential",
+        "mean_abs_shap": 0.07597
+      },
+      {
+        "rank": 5,
+        "feature": "is_within_facility",
+        "mean_abs_shap": 0.06444
+      },
+      {
+        "rank": 6,
+        "feature": "frp",
+        "mean_abs_shap": 0.04703
+      },
+      {
+        "rank": 7,
+        "feature": "latitude",
+        "mean_abs_shap": 0.01096
+      },
+      {
+        "rank": 8,
+        "feature": "bright_ti4",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 9,
+        "feature": "confidence_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 10,
+        "feature": "daynight_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 11,
+        "feature": "persistence_7d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 12,
+        "feature": "persistence_30d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 13,
+        "feature": "night_ratio",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 14,
+        "feature": "baseline_deviation",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 15,
+        "feature": "land_cover_code",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "MINING": [
+      {
+        "rank": 1,
+        "feature": "bright_differential",
+        "mean_abs_shap": 1.31589
+      },
+      {
+        "rank": 2,
+        "feature": "longitude",
+        "mean_abs_shap": 0.24944
+      },
+      {
+        "rank": 3,
+        "feature": "frp",
+        "mean_abs_shap": 0.07034
+      },
+      {
+        "rank": 4,
+        "feature": "facility_distance_km",
+        "mean_abs_shap": 0.01038
+      },
+      {
+        "rank": 5,
+        "feature": "bright_ti4",
+        "mean_abs_shap": 0.00984
+      },
+      {
+        "rank": 6,
+        "feature": "bright_t31",
+        "mean_abs_shap": 0.00727
+      },
+      {
+        "rank": 7,
+        "feature": "latitude",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 8,
+        "feature": "confidence_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 9,
+        "feature": "daynight_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 10,
+        "feature": "is_within_facility",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 11,
+        "feature": "persistence_7d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 12,
+        "feature": "persistence_30d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 13,
+        "feature": "night_ratio",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 14,
+        "feature": "baseline_deviation",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 15,
+        "feature": "land_cover_code",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "WILDFIRE": [
+      {
+        "rank": 1,
+        "feature": "bright_t31",
+        "mean_abs_shap": 0.909
+      },
+      {
+        "rank": 2,
+        "feature": "bright_differential",
+        "mean_abs_shap": 0.42307
+      },
+      {
+        "rank": 3,
+        "feature": "longitude",
+        "mean_abs_shap": 0.06054
+      },
+      {
+        "rank": 4,
+        "feature": "facility_distance_km",
+        "mean_abs_shap": 0.03589
+      },
+      {
+        "rank": 5,
+        "feature": "latitude",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 6,
+        "feature": "frp",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 7,
+        "feature": "bright_ti4",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 8,
+        "feature": "confidence_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 9,
+        "feature": "daynight_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 10,
+        "feature": "is_within_facility",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 11,
+        "feature": "persistence_7d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 12,
+        "feature": "persistence_30d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 13,
+        "feature": "night_ratio",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 14,
+        "feature": "baseline_deviation",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 15,
+        "feature": "land_cover_code",
+        "mean_abs_shap": 0.0
+      }
+    ],
+    "INDUSTRIAL_FIRE": [
+      {
+        "rank": 1,
+        "feature": "frp",
+        "mean_abs_shap": 0.88809
+      },
+      {
+        "rank": 2,
+        "feature": "bright_t31",
+        "mean_abs_shap": 0.39144
+      },
+      {
+        "rank": 3,
+        "feature": "latitude",
+        "mean_abs_shap": 0.06168
+      },
+      {
+        "rank": 4,
+        "feature": "longitude",
+        "mean_abs_shap": 0.03429
+      },
+      {
+        "rank": 5,
+        "feature": "night_ratio",
+        "mean_abs_shap": 0.03208
+      },
+      {
+        "rank": 6,
+        "feature": "bright_ti4",
+        "mean_abs_shap": 0.02636
+      },
+      {
+        "rank": 7,
+        "feature": "bright_differential",
+        "mean_abs_shap": 0.02241
+      },
+      {
+        "rank": 8,
+        "feature": "confidence_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 9,
+        "feature": "daynight_encoded",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 10,
+        "feature": "facility_distance_km",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 11,
+        "feature": "is_within_facility",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 12,
+        "feature": "persistence_7d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 13,
+        "feature": "persistence_30d",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 14,
+        "feature": "baseline_deviation",
+        "mean_abs_shap": 0.0
+      },
+      {
+        "rank": 15,
+        "feature": "land_cover_code",
+        "mean_abs_shap": 0.0
+      }
+    ]
+  },
+  "interpretability_note": "XGBoost global feature importance reflects how much each feature shifts class margins in the multi:softprob trees. This is NOT a ranking of operational risk factors.",
+  "dataset_sha256": "9974914e1875549a1424afd10e402c18d18060ce3fb46c8431bcfb57781536dd",
+  "shap_version": "0.52.0",
+  "xgboost_version": "3.4.1"
+}

@@ -1,0 +1,139 @@
+{
+  "manifest_version": "2.0.0",
+  "generated_at": "2026-09-11T19:54:00Z",
+  "project": "AgniSense AI",
+  "target_geography": {
+    "name": "Pan-India Major Industrial, Mining, and Forest Tracts",
+    "regions": [
+      {
+        "name": "Gujarat Industrial Corridor",
+        "bounding_box": { "min_lon": 69.5, "min_lat": 20.8, "max_lon": 73.5, "max_lat": 22.8 },
+        "primary_types": ["GAS_FLARE", "INDUSTRIAL_FIRE", "MINING", "AGRICULTURAL_BURNING"]
+      },
+      {
+        "name": "Maharashtra Industrial Belt",
+        "bounding_box": { "min_lon": 72.8, "min_lat": 18.7, "max_lon": 73.5, "max_lat": 19.4 },
+        "primary_types": ["GAS_FLARE", "INDUSTRIAL_FIRE"]
+      },
+      {
+        "name": "Odisha Industrial & Mining Belt",
+        "bounding_box": { "min_lon": 84.8, "min_lat": 20.5, "max_lon": 86.6, "max_lat": 22.2 },
+        "primary_types": ["MINING", "WILDFIRE"]
+      },
+      {
+        "name": "Jharkhand Coal Basin",
+        "bounding_box": { "min_lon": 85.8, "min_lat": 23.5, "max_lon": 86.8, "max_lat": 24.0 },
+        "primary_types": ["MINING"]
+      },
+      {
+        "name": "Chhattisgarh Mining & Power Belt",
+        "bounding_box": { "min_lon": 82.2, "min_lat": 22.0, "max_lon": 83.2, "max_lat": 22.8 },
+        "primary_types": ["MINING"]
+      },
+      {
+        "name": "Central Satpura Range",
+        "bounding_box": { "min_lon": 77.8, "min_lat": 22.0, "max_lon": 78.8, "max_lat": 22.8 },
+        "primary_types": ["WILDFIRE"]
+      }
+    ],
+    "srid": 4326
+  },
+  "sources": [
+    {
+      "id": "FIRMS_INDIA_HISTORICAL_2020_2025",
+      "name": "NASA FIRMS VIIRS Active Fire Archive (Multi-Region India 2020-2025)",
+      "provider": "NASA LANCE / EOSDIS",
+      "url": "https://firms.modaps.eosdis.nasa.gov/download/",
+      "sensors": [
+        "VIIRS_SNPP_NRT",
+        "VIIRS_NOAA20_NRT",
+        "VIIRS_NOAA21_NRT"
+      ],
+      "temporal_coverage": {
+        "start": "2020-06-01T00:00:00Z",
+        "end": "2026-02-15T23:59:59Z",
+        "nominal_years": "2020-2025"
+      },
+      "license": "NASA Open Data Policy (Public Domain / No Restrictions)",
+      "checksum": "sha256:dc44c4f8d8be9cd79f75119199a05b17c598d58a3e4675d1d02df46a3918ce60",
+      "local_path": "backend/data/training/raw/firms_india_historical.csv",
+      "preprocessing_version": "firms_parser_v2.0"
+    },
+    {
+      "id": "NOAA_VNF_3_0",
+      "name": "VIIRS Nightfire (VNF) Global Gas Flare Catalog (Pan-India Industrial Terminals)",
+      "provider": "Earth Observation Group, Payne Institute, Colorado School of Mines / NOAA",
+      "url": "https://payneinstitute.mines.edu/eog/viirs-nightfire-vnf/",
+      "version": "VNF 3.0 (Planck Curve Multi-spectral Fitting)",
+      "temporal_coverage": {
+        "start": "2020-01-01T00:00:00Z",
+        "end": "2026-03-01T23:59:59Z"
+      },
+      "license": "Creative Commons Attribution 4.0 International (CC-BY 4.0)",
+      "checksum": "sha256:d765ed7114b677d780d76c073b84ed493dd2d2f8c9dd54798a5000b11ab71108",
+      "local_path": "backend/data/training/labels/vnf_gas_flares.json",
+      "matching_criteria": {
+        "spatial_tolerance_km": 0.75,
+        "solar_zenith_requirement": "Night overpasses (solar zenith >= 95 deg)",
+        "min_combustion_temp_kelvin": 1400.0,
+        "resulting_label_source": "VNF_REFERENCE",
+        "resulting_label_type": "REFERENCE_LABEL"
+      }
+    },
+    {
+      "id": "INDUSTRIAL_INCIDENT_REGISTRY",
+      "name": "Verified Industrial Incident Catalog (DISHA / PESO / Regulatory Notices 2020-2025)",
+      "provider": "Directorate of Industrial Safety and Health (DISH) / PESO / Regulatory Notices / CSB & eMARS",
+      "url": "https://emars.jrc.ec.europa.eu/",
+      "version": "v2.0",
+      "temporal_coverage": {
+        "start": "2020-01-01T00:00:00Z",
+        "end": "2026-03-01T23:59:59Z"
+      },
+      "license": "Open Government Data / Public Incident Disclosure",
+      "checksum": "sha256:04488f08636eb6e48540b89f590782c9ce83112a5e1c1786261ed6e03368398d",
+      "local_path": "backend/data/training/labels/industrial_incidents.json",
+      "matching_criteria": {
+        "spatial_tolerance_km": 0.50,
+        "temporal_tolerance_hours": 12.0,
+        "resulting_label_source": "INDUSTRIAL_INCIDENT_REFERENCE",
+        "resulting_label_type": "REFERENCE_LABEL"
+      }
+    },
+    {
+      "id": "GLOBAL_MINING_FOOTPRINTS",
+      "name": "Global Mining Footprint Dataset & OSM Mining Polygons (India Coalfields & Quarries)",
+      "provider": "Maus et al. (Nature Scientific Data 2020) & OpenStreetMap Contributors",
+      "url": "https://doi.org/10.1038/s41597-020-00624-w",
+      "version": "2020.1 / OSM 2026",
+      "license": "ODbL / CC-BY 4.0",
+      "checksum": "sha256:ca285bbc2484e5c7f7811a3c044669f59ba61b36b82a0b78398429f962d8f9d9",
+      "local_path": "backend/data/training/labels/mining_footprints.json",
+      "matching_criteria": {
+        "spatial_containment": "Point-in-polygon containment or 1.5 - 3.0 km active basin buffer",
+        "resulting_label_source": "GLOBAL_MINING_REFERENCE",
+        "resulting_label_type": "REFERENCE_LABEL"
+      }
+    },
+    {
+      "id": "MODIS_MCD64A1_BURNED_AREA",
+      "name": "MODIS MCD64A1 Burned Area Reference Product (Similipal, Satpura, Shoolpaneshwar)",
+      "provider": "NASA LP DAAC / USGS",
+      "url": "https://lpdaac.usgs.gov/products/mcd64a1v061/",
+      "version": "Collection 6.1 (500m Monthly Burned Area)",
+      "temporal_coverage": {
+        "start": "2020-01-01T00:00:00Z",
+        "end": "2026-03-01T23:59:59Z"
+      },
+      "license": "NASA Open Data Policy",
+      "checksum": "sha256:3c1163cae21d5cd6fae2783dfe0b9788544638362fbee5660643758924ae6f1f",
+      "local_path": "backend/data/training/labels/wildfire_perimeters.json",
+      "matching_criteria": {
+        "spatial_containment": "Burned area perimeter intersection",
+        "temporal_tolerance_days": 2.0,
+        "resulting_label_source": "MCD64A1_REFERENCE",
+        "resulting_label_type": "REFERENCE_LABEL"
+      }
+    }
+  ]
+}

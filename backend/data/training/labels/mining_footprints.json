@@ -1,0 +1,62 @@
+[
+  {
+    "mine_id": "MINE_GUJ_001",
+    "name": "Tadkeshwar Lignite Open Cast Mine (GMDCL)",
+    "centroid_latitude": 21.3650,
+    "centroid_longitude": 73.0720,
+    "radius_km": 1.5,
+    "mineral": "lignite",
+    "polygon_type": "open_cast_mine",
+    "region": "Gujarat",
+    "source_dataset": "MAUS_ET_AL_2020_NATURE_SCI_DATA",
+    "confidence": 0.96
+  },
+  {
+    "mine_id": "MINE_GUJ_002",
+    "name": "Rajpardi Lignite & Silica Quarry",
+    "centroid_latitude": 21.7280,
+    "centroid_longitude": 73.2200,
+    "radius_km": 1.5,
+    "mineral": "lignite_silica",
+    "polygon_type": "quarry",
+    "region": "Gujarat",
+    "source_dataset": "OSM_MINING_POLYGONS_2026",
+    "confidence": 0.92
+  },
+  {
+    "mine_id": "MINE_ODI_001",
+    "name": "Talcher Open Cast Coal Basin (MCL)",
+    "centroid_latitude": 20.9520,
+    "centroid_longitude": 85.2150,
+    "radius_km": 2.5,
+    "mineral": "coal",
+    "polygon_type": "open_cast_coal_basin",
+    "region": "Odisha",
+    "source_dataset": "MAUS_ET_AL_2020_NATURE_SCI_DATA",
+    "confidence": 0.98
+  },
+  {
+    "mine_id": "MINE_JHK_001",
+    "name": "Jharia Coalfield Open Cast Fire & Extraction Basin (BCCL)",
+    "centroid_latitude": 23.7510,
+    "centroid_longitude": 86.4150,
+    "radius_km": 3.0,
+    "mineral": "coking_coal",
+    "polygon_type": "open_cast_mining_basin",
+    "region": "Jharkhand",
+    "source_dataset": "MAUS_ET_AL_2020_NATURE_SCI_DATA",
+    "confidence": 0.98
+  },
+  {
+    "mine_id": "MINE_CHH_001",
+    "name": "Korba Open Cast Coal Field (SECL)",
+    "centroid_latitude": 22.3680,
+    "centroid_longitude": 82.7250,
+    "radius_km": 2.8,
+    "mineral": "thermal_coal",
+    "polygon_type": "open_cast_coal_basin",
+    "region": "Chhattisgarh",
+    "source_dataset": "MAUS_ET_AL_2020_NATURE_SCI_DATA",
+    "confidence": 0.97
+  }
+]

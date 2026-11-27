@@ -1,0 +1,806 @@
+[
+  {
+    "id": "FAC_NARMADA",
+    "osmId": "osm_way_84920194",
+    "name": "Narmada Petrochemical Complex",
+    "facilityType": "PETROCHEMICAL_COMPLEX",
+    "latitude": 21.7142,
+    "longitude": 72.5824,
+    "district": "Dahej PCPIR, Bharuch",
+    "state": "Gujarat",
+    "totalEventsCount": 214,
+    "primaryClassification": "GAS_FLARE",
+    "lastEventDate": "2026-09-10T14:22:00Z",
+    "description": "Major ethylene cracking & aromatic hydrocarbon processing facility. Currently displaying significant off-gas flare escalation 3.9x beyond historical baseline.",
+    "baselineDetectionsPerWeek": 19,
+    "currentDetectionsPerWeek": 48,
+    "baselineDeviation": 2.53,
+    "currentRiskScore": 77,
+    "currentRiskLevel": "HIGH",
+    "status": "ANOMALOUS",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 11,
+        "baselineCount": 19,
+        "avgFRP": 24.2,
+        "riskScore": 39,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 13,
+        "baselineCount": 19,
+        "avgFRP": 26.1,
+        "riskScore": 39,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 18,
+        "baselineCount": 19,
+        "avgFRP": 38.5,
+        "riskScore": 44,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 34,
+        "baselineCount": 19,
+        "avgFRP": 62,
+        "riskScore": 63,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 48,
+        "baselineCount": 19,
+        "avgFRP": 94.8,
+        "riskScore": 77,
+        "isAnomaly": true
+      }
+    ]
+  },
+  {
+    "id": "FAC_JAMNAGAR",
+    "osmId": "osm_node_49201844",
+    "name": "Jamnagar Mega Refinery & Petrochemicals",
+    "facilityType": "REFINERY",
+    "latitude": 22.3562,
+    "longitude": 69.8642,
+    "district": "Jamnagar",
+    "state": "Gujarat",
+    "totalEventsCount": 842,
+    "primaryClassification": "GAS_FLARE",
+    "lastEventDate": "2026-09-10T12:15:00Z",
+    "description": "Largest single-location petroleum refining hub with regular controlled ground flaring and coker unit thermal exhausts.",
+    "baselineDetectionsPerWeek": 47.25,
+    "currentDetectionsPerWeek": 64,
+    "baselineDeviation": 1.35,
+    "currentRiskScore": 64,
+    "currentRiskLevel": "HIGH",
+    "status": "NORMAL",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 41,
+        "baselineCount": 47.25,
+        "avgFRP": 48,
+        "riskScore": 57,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 44,
+        "baselineCount": 47.25,
+        "avgFRP": 49.5,
+        "riskScore": 57,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 46,
+        "baselineCount": 47.25,
+        "avgFRP": 52.1,
+        "riskScore": 57,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 58,
+        "baselineCount": 47.25,
+        "avgFRP": 64,
+        "riskScore": 61,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 64,
+        "baselineCount": 47.25,
+        "avgFRP": 71.5,
+        "riskScore": 64,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_HAZIRA",
+    "osmId": "osm_way_29104812",
+    "name": "Hazira Coastal Industrial & Steel Complex",
+    "facilityType": "STEEL_MILL",
+    "latitude": 21.1185,
+    "longitude": 72.6482,
+    "district": "Surat Coastal Zone",
+    "state": "Gujarat",
+    "totalEventsCount": 310,
+    "primaryClassification": "INDUSTRIAL_FIRE",
+    "lastEventDate": "2026-09-10T09:40:00Z",
+    "description": "Integrated blast furnace and DRI steel processing center with adjacent LNG terminal. Uncontrolled thermal plume detected in scrap processing sector.",
+    "baselineDetectionsPerWeek": 19.75,
+    "currentDetectionsPerWeek": 41,
+    "baselineDeviation": 2.08,
+    "currentRiskScore": 73,
+    "currentRiskLevel": "HIGH",
+    "status": "ANOMALOUS",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 15,
+        "baselineCount": 19.75,
+        "avgFRP": 32,
+        "riskScore": 43,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 16,
+        "baselineCount": 19.75,
+        "avgFRP": 34,
+        "riskScore": 43,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 19,
+        "baselineCount": 19.75,
+        "avgFRP": 39,
+        "riskScore": 44,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 29,
+        "baselineCount": 19.75,
+        "avgFRP": 68,
+        "riskScore": 58,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 41,
+        "baselineCount": 19.75,
+        "avgFRP": 88.4,
+        "riskScore": 73,
+        "isAnomaly": true
+      }
+    ]
+  },
+  {
+    "id": "FAC_ANKLESHWAR",
+    "osmId": "osm_way_59104810",
+    "name": "Ankleshwar Chemical & Agrochemical Hub",
+    "facilityType": "CHEMICAL_PLANT",
+    "latitude": 21.632,
+    "longitude": 73.0125,
+    "district": "Bharuch",
+    "state": "Gujarat",
+    "totalEventsCount": 142,
+    "primaryClassification": "INDUSTRIAL_FIRE",
+    "lastEventDate": "2026-09-10T05:12:00Z",
+    "description": "Dense cluster of dye, pigment, and specialty intermediate manufacturing units with active incineration furnaces.",
+    "baselineDetectionsPerWeek": 11.5,
+    "currentDetectionsPerWeek": 21,
+    "baselineDeviation": 1.83,
+    "currentRiskScore": 57,
+    "currentRiskLevel": "MODERATE",
+    "status": "ELEVATED",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 8,
+        "baselineCount": 11.5,
+        "avgFRP": 18,
+        "riskScore": 35,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 9,
+        "baselineCount": 11.5,
+        "avgFRP": 19.5,
+        "riskScore": 38,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 12,
+        "baselineCount": 11.5,
+        "avgFRP": 25,
+        "riskScore": 39,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 17,
+        "baselineCount": 11.5,
+        "avgFRP": 42,
+        "riskScore": 48,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 21,
+        "baselineCount": 11.5,
+        "avgFRP": 58.2,
+        "riskScore": 57,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_MUNDRA",
+    "osmId": "osm_way_19482014",
+    "name": "Mundra Ultra Mega Power & Energy Station",
+    "facilityType": "POWER_STATION",
+    "latitude": 22.834,
+    "longitude": 69.521,
+    "district": "Kutch",
+    "state": "Gujarat",
+    "totalEventsCount": 490,
+    "primaryClassification": "GAS_FLARE",
+    "lastEventDate": "2026-09-09T23:50:00Z",
+    "description": "Supercritical thermal power generation facility with flue gas desulfurization and continuous baseline exhaust emissions.",
+    "baselineDetectionsPerWeek": 28.5,
+    "currentDetectionsPerWeek": 29,
+    "baselineDeviation": 1.02,
+    "currentRiskScore": 49,
+    "currentRiskLevel": "MODERATE",
+    "status": "NORMAL",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 27,
+        "baselineCount": 28.5,
+        "avgFRP": 35,
+        "riskScore": 49,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 28,
+        "baselineCount": 28.5,
+        "avgFRP": 36.2,
+        "riskScore": 49,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 29,
+        "baselineCount": 28.5,
+        "avgFRP": 36.8,
+        "riskScore": 49,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 30,
+        "baselineCount": 28.5,
+        "avgFRP": 38,
+        "riskScore": 50,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 29,
+        "baselineCount": 28.5,
+        "avgFRP": 37.1,
+        "riskScore": 49,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_VADODARA",
+    "osmId": "osm_way_71049214",
+    "name": "Vadodara Refinery & Polymer Works",
+    "facilityType": "REFINERY",
+    "latitude": 22.3845,
+    "longitude": 73.125,
+    "district": "Vadodara City Perimeter",
+    "state": "Gujarat",
+    "totalEventsCount": 365,
+    "primaryClassification": "GAS_FLARE",
+    "lastEventDate": "2026-09-10T02:30:00Z",
+    "description": "Public sector petroleum refinery with catalytic reforming and fluid catalytic cracking units under continuous monitoring.",
+    "baselineDetectionsPerWeek": 22.75,
+    "currentDetectionsPerWeek": 26,
+    "baselineDeviation": 1.14,
+    "currentRiskScore": 48,
+    "currentRiskLevel": "MODERATE",
+    "status": "NORMAL",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 21,
+        "baselineCount": 22.75,
+        "avgFRP": 31,
+        "riskScore": 45,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 22,
+        "baselineCount": 22.75,
+        "avgFRP": 32.5,
+        "riskScore": 46,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 23,
+        "baselineCount": 22.75,
+        "avgFRP": 33,
+        "riskScore": 46,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 25,
+        "baselineCount": 22.75,
+        "avgFRP": 36,
+        "riskScore": 47,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 26,
+        "baselineCount": 22.75,
+        "avgFRP": 39.5,
+        "riskScore": 48,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_GANDHAR",
+    "osmId": "osm_node_30194821",
+    "name": "Gandhar Onshore Oil & Natural Gas Field",
+    "facilityType": "PETROCHEMICAL_COMPLEX",
+    "latitude": 21.892,
+    "longitude": 72.842,
+    "district": "Bharuch Sedimentary Basin",
+    "state": "Gujarat",
+    "totalEventsCount": 180,
+    "primaryClassification": "GAS_FLARE",
+    "lastEventDate": "2026-09-09T18:12:00Z",
+    "description": "Natural gas processing separator units and wellhead flaring systems along the Gulf of Khambhat coastline.",
+    "baselineDetectionsPerWeek": 13.25,
+    "currentDetectionsPerWeek": 25,
+    "baselineDeviation": 1.89,
+    "currentRiskScore": 58,
+    "currentRiskLevel": "MODERATE",
+    "status": "ELEVATED",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 9,
+        "baselineCount": 13.25,
+        "avgFRP": 22,
+        "riskScore": 38,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 10,
+        "baselineCount": 13.25,
+        "avgFRP": 23.5,
+        "riskScore": 38,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 14,
+        "baselineCount": 13.25,
+        "avgFRP": 31,
+        "riskScore": 40,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 20,
+        "baselineCount": 13.25,
+        "avgFRP": 48,
+        "riskScore": 50,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 25,
+        "baselineCount": 13.25,
+        "avgFRP": 63.4,
+        "riskScore": 58,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_MORBI",
+    "osmId": "osm_way_64910283",
+    "name": "Morbi Ceramic Kiln Cluster & Clinker",
+    "facilityType": "CEMENT_FACTORY",
+    "latitude": 22.812,
+    "longitude": 70.835,
+    "district": "Morbi",
+    "state": "Gujarat",
+    "totalEventsCount": 1120,
+    "primaryClassification": "MINING",
+    "lastEventDate": "2026-09-10T11:00:00Z",
+    "description": "Over 800 vitrified tile and sanitaryware roller hearth kilns generating stable, routine daily thermal emissions.",
+    "baselineDetectionsPerWeek": 55.5,
+    "currentDetectionsPerWeek": 56,
+    "baselineDeviation": 1.01,
+    "currentRiskScore": 54,
+    "currentRiskLevel": "MODERATE",
+    "status": "NORMAL",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 54,
+        "baselineCount": 55.5,
+        "avgFRP": 28,
+        "riskScore": 53,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 55,
+        "baselineCount": 55.5,
+        "avgFRP": 28.5,
+        "riskScore": 54,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 56,
+        "baselineCount": 55.5,
+        "avgFRP": 29,
+        "riskScore": 54,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 57,
+        "baselineCount": 55.5,
+        "avgFRP": 29.8,
+        "riskScore": 54,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 56,
+        "baselineCount": 55.5,
+        "avgFRP": 29.2,
+        "riskScore": 54,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_KHAVDA",
+    "osmId": "osm_node_81920394",
+    "name": "Khavda Lignite Mine & Mineral Works",
+    "facilityType": "MINING_SITE",
+    "latitude": 23.85,
+    "longitude": 69.72,
+    "district": "Great Rann of Kutch",
+    "state": "Gujarat",
+    "totalEventsCount": 168,
+    "primaryClassification": "MINING",
+    "lastEventDate": "2026-09-08T15:20:00Z",
+    "description": "Open-cast lignite extraction and spontaneous combustion control zone with intermittent thermal hot spots.",
+    "baselineDetectionsPerWeek": 14,
+    "currentDetectionsPerWeek": 13,
+    "baselineDeviation": 0.93,
+    "currentRiskScore": 37,
+    "currentRiskLevel": "MODERATE",
+    "status": "NORMAL",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 14,
+        "baselineCount": 14,
+        "avgFRP": 16,
+        "riskScore": 37,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 13,
+        "baselineCount": 14,
+        "avgFRP": 15.5,
+        "riskScore": 37,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 15,
+        "baselineCount": 14,
+        "avgFRP": 17,
+        "riskScore": 41,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 14,
+        "baselineCount": 14,
+        "avgFRP": 16.2,
+        "riskScore": 37,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 13,
+        "baselineCount": 14,
+        "avgFRP": 15.8,
+        "riskScore": 37,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_ALANG",
+    "osmId": "osm_way_39102948",
+    "name": "Alang Industrial Ship Dismantling Yard",
+    "facilityType": "STEEL_MILL",
+    "latitude": 21.412,
+    "longitude": 72.185,
+    "district": "Bhavnagar Gulf Shore",
+    "state": "Gujarat",
+    "totalEventsCount": 284,
+    "primaryClassification": "INDUSTRIAL_FIRE",
+    "lastEventDate": "2026-09-10T07:15:00Z",
+    "description": "Ship recycling plots using heavy oxy-acetylene torch torch cutting and localized scrap metallurgical processing.",
+    "baselineDetectionsPerWeek": 19.75,
+    "currentDetectionsPerWeek": 27,
+    "baselineDeviation": 1.37,
+    "currentRiskScore": 53,
+    "currentRiskLevel": "MODERATE",
+    "status": "NORMAL",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 17,
+        "baselineCount": 19.75,
+        "avgFRP": 22,
+        "riskScore": 41,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 18,
+        "baselineCount": 19.75,
+        "avgFRP": 23,
+        "riskScore": 41,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 20,
+        "baselineCount": 19.75,
+        "avgFRP": 27.5,
+        "riskScore": 42,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 24,
+        "baselineCount": 19.75,
+        "avgFRP": 36,
+        "riskScore": 48,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 27,
+        "baselineCount": 19.75,
+        "avgFRP": 43.2,
+        "riskScore": 53,
+        "isAnomaly": false
+      }
+    ]
+  },
+  {
+    "id": "FAC_PANOLI",
+    "osmId": "osm_node_92019482",
+    "name": "Panoli Specialty Chemicals & Pesticides Park",
+    "facilityType": "CHEMICAL_PLANT",
+    "latitude": 21.528,
+    "longitude": 72.975,
+    "district": "Bharuch",
+    "state": "Gujarat",
+    "totalEventsCount": 104,
+    "primaryClassification": "INDUSTRIAL_FIRE",
+    "lastEventDate": "2026-09-10T13:40:00Z",
+    "description": "Organic chemical and solvent recovery plants. Anomaly detected in waste solvent treatment incinerator stack.",
+    "baselineDetectionsPerWeek": 9,
+    "currentDetectionsPerWeek": 18,
+    "baselineDeviation": 2,
+    "currentRiskScore": 55,
+    "currentRiskLevel": "MODERATE",
+    "status": "ANOMALOUS",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 6,
+        "baselineCount": 9,
+        "avgFRP": 16,
+        "riskScore": 34,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 7,
+        "baselineCount": 9,
+        "avgFRP": 17.5,
+        "riskScore": 35,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 9,
+        "baselineCount": 9,
+        "avgFRP": 22,
+        "riskScore": 38,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 14,
+        "baselineCount": 9,
+        "avgFRP": 39,
+        "riskScore": 46,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 18,
+        "baselineCount": 9,
+        "avgFRP": 56.4,
+        "riskScore": 55,
+        "isAnomaly": true
+      }
+    ]
+  },
+  {
+    "id": "FAC_DAHEJ_LNG",
+    "osmId": "osm_way_88201934",
+    "name": "Dahej Marine LNG & Cryogenic Terminal",
+    "facilityType": "PETROCHEMICAL_COMPLEX",
+    "latitude": 21.684,
+    "longitude": 72.521,
+    "district": "Gulf of Khambhat Coastline",
+    "state": "Gujarat",
+    "totalEventsCount": 62,
+    "primaryClassification": "GAS_FLARE",
+    "lastEventDate": "2026-09-07T21:10:00Z",
+    "description": "Regasification and marine offloading terminal with high-efficiency boil-off gas flare system operated under closed loops.",
+    "baselineDetectionsPerWeek": 4.25,
+    "currentDetectionsPerWeek": 4,
+    "baselineDeviation": 0.94,
+    "currentRiskScore": 34,
+    "currentRiskLevel": "MODERATE",
+    "status": "NORMAL",
+    "history": [
+      {
+        "week": "W33 (Aug 10)",
+        "date": "2026-08-10",
+        "detectionsCount": 4,
+        "baselineCount": 4.25,
+        "avgFRP": 14,
+        "riskScore": 34,
+        "isAnomaly": false
+      },
+      {
+        "week": "W34 (Aug 17)",
+        "date": "2026-08-17",
+        "detectionsCount": 5,
+        "baselineCount": 4.25,
+        "avgFRP": 15,
+        "riskScore": 36,
+        "isAnomaly": false
+      },
+      {
+        "week": "W35 (Aug 24)",
+        "date": "2026-08-24",
+        "detectionsCount": 4,
+        "baselineCount": 4.25,
+        "avgFRP": 14.2,
+        "riskScore": 34,
+        "isAnomaly": false
+      },
+      {
+        "week": "W36 (Aug 31)",
+        "date": "2026-08-31",
+        "detectionsCount": 4,
+        "baselineCount": 4.25,
+        "avgFRP": 15.1,
+        "riskScore": 34,
+        "isAnomaly": false
+      },
+      {
+        "week": "W37 (Sep 07)",
+        "date": "2026-09-07",
+        "detectionsCount": 4,
+        "baselineCount": 4.25,
+        "avgFRP": 14.8,
+        "riskScore": 34,
+        "isAnomaly": false
+      }
+    ]
+  }
+]

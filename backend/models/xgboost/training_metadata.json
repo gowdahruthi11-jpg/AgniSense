@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-09-11T20:07:00Z",
+  "features": [
+    "latitude",
+    "longitude",
+    "frp",
+    "bright_ti4",
+    "bright_t31",
+    "bright_differential",
+    "confidence_encoded",
+    "daynight_encoded",
+    "facility_distance_km",
+    "is_within_facility",
+    "persistence_7d",
+    "persistence_30d",
+    "night_ratio",
+    "baseline_deviation",
+    "land_cover_code"
+  ],
+  "dataset_records": 57,
+  "primary_model_artifact": "backend/models/xgboost/model_binary.json",
+  "secondary_model_artifact": "backend/models/xgboost/model_multiclass.json",
+  "hyperparameters_binary": {
+    "experiment_type": "binary",
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.08,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 2,
+    "scale_pos_weight": 1.25,
+    "seed": 42,
+    "missing_value_strategy": "native_xgboost_nan"
+  },
+  "hyperparameters_multiclass": {
+    "experiment_type": "multiclass",
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.08,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 2,
+    "scale_pos_weight": null,
+    "seed": 42,
+    "missing_value_strategy": "native_xgboost_nan"
+  }
+}

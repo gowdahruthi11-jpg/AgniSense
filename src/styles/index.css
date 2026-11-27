@@ -1,0 +1,760 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800&display=swap');
+
+/* ===================================================================
+   AGNISENSE AI — PHASE 9 TACTICAL GEOSPATIAL COMMAND CENTER
+   Dark Tactical Design System
+   =================================================================== */
+
+:root {
+  /* ----------------------------------------------------------------
+     SURFACE & BACKGROUND — Deep Navy Tactical
+     ---------------------------------------------------------------- */
+  --bg-app:        #060c17;
+  --bg-sidebar:    #07101f;
+  --bg-surface:    #0b1628;
+  --bg-card:       #0d1a30;
+  --bg-card-hover: #10203a;
+  --bg-glass:      rgba(11, 22, 40, 0.92);
+  --bg-elevated:   #111d30;
+  --bg-input:      #0d1a30;
+  --bg-overlay:    rgba(3, 8, 18, 0.85);
+  --bg-panel:      rgba(7, 16, 31, 0.96);
+
+  /* ----------------------------------------------------------------
+     BORDERS — Tactical Thin Lines
+     ---------------------------------------------------------------- */
+  --border-subtle:    rgba(0, 212, 255, 0.06);
+  --border-medium:    rgba(0, 212, 255, 0.12);
+  --border-accent:    rgba(0, 212, 255, 0.25);
+  --border-glow:      rgba(0, 212, 255, 0.4);
+  --border-tactical:  rgba(0, 180, 216, 0.18);
+  --border-steel:     rgba(100, 116, 139, 0.2);
+
+  /* ----------------------------------------------------------------
+     TYPOGRAPHY
+     ---------------------------------------------------------------- */
+  --font-sans:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono:    'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+  --font-display: 'Orbitron', 'Inter', sans-serif;
+
+  --text-main:        #e2e8f0;
+  --text-secondary:   #94a3b8;
+  --text-muted:       #4a5a72;
+  --text-dim:         #2d3a4e;
+  --text-highlight:   #67e8f9;
+  --text-cyan:        #22d3ee;
+  --text-teal:        #2dd4bf;
+  --text-white:       #f8fafc;
+
+  /* ----------------------------------------------------------------
+     BRAND & ACCENT COLORS
+     ---------------------------------------------------------------- */
+  --brand-primary:      #0891b2;       /* Teal/Cyan — primary UI */
+  --brand-primary-glow: rgba(8, 145, 178, 0.25);
+  --brand-cyan:         #06b6d4;
+  --brand-cyan-light:   #67e8f9;
+  --brand-orange:       #f97316;       /* Thermal event markers */
+  --brand-amber:        #f59e0b;       /* High-risk alerts */
+
+  /* ----------------------------------------------------------------
+     OPERATIONAL RISK LEVELS
+     ---------------------------------------------------------------- */
+  --risk-critical:        #ef4444;
+  --risk-critical-dark:   #dc2626;
+  --risk-critical-bg:     rgba(239, 68, 68, 0.08);
+  --risk-critical-border: rgba(239, 68, 68, 0.25);
+  --risk-critical-glow:   rgba(239, 68, 68, 0.3);
+
+  --risk-high:            #f97316;
+  --risk-high-bg:         rgba(249, 115, 22, 0.08);
+  --risk-high-border:     rgba(249, 115, 22, 0.25);
+
+  --risk-mod:             #f59e0b;
+  --risk-mod-bg:          rgba(245, 158, 11, 0.08);
+  --risk-mod-border:      rgba(245, 158, 11, 0.25);
+
+  --risk-low:             #10b981;
+  --risk-low-bg:          rgba(16, 185, 129, 0.08);
+  --risk-low-border:      rgba(16, 185, 129, 0.25);
+
+  /* ----------------------------------------------------------------
+     THERMAL EVENT CLASSIFICATIONS
+     ---------------------------------------------------------------- */
+  --class-flare:   #38bdf8;   /* Gas Flare — Sky blue */
+  --class-fire:    #ef4444;   /* Industrial Fire — Red */
+  --class-mining:  #d97706;   /* Mining — Amber */
+  --class-agri:    #22c55e;   /* Agricultural — Green */
+  --class-wildfire: #ec4899;  /* Wildfire — Pink */
+
+  /* ----------------------------------------------------------------
+     TRANSITIONS
+     ---------------------------------------------------------------- */
+  --trans-fast:   150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --trans-normal: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --trans-spring: 350ms cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+  /* ----------------------------------------------------------------
+     SHADOWS — Tactical Glow Effects
+     ---------------------------------------------------------------- */
+  --shadow-sm:     0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md:     0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg:     0 10px 30px rgba(0, 0, 0, 0.6);
+  --shadow-glow:   0 0 20px rgba(6, 182, 212, 0.15);
+  --shadow-cyan:   0 0 16px rgba(0, 212, 255, 0.2);
+  --shadow-red:    0 0 20px rgba(239, 68, 68, 0.25);
+  --shadow-panel:  0 8px 32px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(0, 212, 255, 0.08);
+}
+
+/* ===================================================================
+   RESET & BASE
+   =================================================================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* ===================================================================
+   SCROLLBARS — Tactical Minimal
+   =================================================================== */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0, 212, 255, 0.2); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(0, 212, 255, 0.35); }
+
+/* ===================================================================
+   TACTICAL PANEL SYSTEM
+   =================================================================== */
+.tactical-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-tactical);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.tactical-panel::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.4), transparent);
+}
+
+.glass-panel {
+  background: var(--bg-card);
+  border: 1px solid var(--border-tactical);
+  border-radius: 4px;
+  box-shadow: var(--shadow-panel);
+  transition: box-shadow var(--trans-fast), border-color var(--trans-fast);
+}
+
+.glass-panel:hover {
+  border-color: var(--border-accent);
+  box-shadow: var(--shadow-panel), var(--shadow-cyan);
+}
+
+.glass-panel-elevated {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-medium);
+  box-shadow: var(--shadow-lg);
+  border-radius: 4px;
+}
+
+.gis-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-tactical);
+  border-radius: 4px;
+  box-shadow: var(--shadow-md);
+}
+
+.gis-card-header {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===================================================================
+   TACTICAL SECTION HEADERS
+   =================================================================== */
+.tactical-label {
+  font-family: var(--font-display);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--brand-cyan);
+  opacity: 0.8;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.section-header-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-highlight);
+}
+
+/* ===================================================================
+   TELEMETRY / MONO DATA DISPLAY
+   =================================================================== */
+.telemetry-value {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--brand-cyan-light);
+}
+
+.telemetry-label {
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.coord-display {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-cyan);
+  letter-spacing: 0.04em;
+}
+
+/* ===================================================================
+   BADGES
+   =================================================================== */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 2px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.badge-low {
+  background: var(--risk-low-bg);
+  color: #4ade80;
+  border: 1px solid var(--risk-low-border);
+}
+
+.badge-mod {
+  background: var(--risk-mod-bg);
+  color: #fbbf24;
+  border: 1px solid var(--risk-mod-border);
+}
+
+.badge-high {
+  background: var(--risk-high-bg);
+  color: #fb923c;
+  border: 1px solid var(--risk-high-border);
+}
+
+.badge-critical {
+  background: var(--risk-critical-bg);
+  color: #f87171;
+  border: 1px solid var(--risk-critical-border);
+}
+
+.badge-live {
+  background: rgba(16, 185, 129, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  animation: pulse-live 2s infinite;
+}
+
+.badge-demo {
+  background: rgba(245, 158, 11, 0.10);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.3);
+}
+
+.badge-cyan {
+  background: rgba(6, 182, 212, 0.1);
+  color: #22d3ee;
+  border: 1px solid rgba(6, 182, 212, 0.25);
+}
+
+/* ===================================================================
+   BUTTONS
+   =================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 3px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all var(--trans-fast);
+  text-decoration: none;
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  user-select: none;
+  letter-spacing: 0.02em;
+}
+
+.btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: rgba(8, 145, 178, 0.2);
+  color: #67e8f9;
+  border-color: rgba(8, 145, 178, 0.4);
+}
+.btn-primary:hover:not(:disabled) {
+  background: rgba(8, 145, 178, 0.32);
+  border-color: rgba(8, 145, 178, 0.6);
+  box-shadow: 0 0 12px rgba(8, 145, 178, 0.2);
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-steel);
+  color: var(--text-secondary);
+}
+.btn-secondary:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: var(--border-accent);
+  color: var(--text-main);
+}
+
+.btn-danger {
+  background: var(--risk-critical-bg);
+  border: 1px solid var(--risk-critical-border);
+  color: #f87171;
+}
+.btn-danger:hover:not(:disabled) {
+  background: rgba(239, 68, 68, 0.15);
+}
+
+.btn-thermal {
+  background: rgba(249, 115, 22, 0.12);
+  border: 1px solid rgba(249, 115, 22, 0.3);
+  color: #fb923c;
+}
+.btn-thermal:hover:not(:disabled) {
+  background: rgba(249, 115, 22, 0.22);
+  box-shadow: 0 0 12px rgba(249, 115, 22, 0.2);
+}
+
+.btn-sm {
+  padding: 3px 8px;
+  font-size: 10px;
+  border-radius: 2px;
+}
+
+.btn-icon {
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border-radius: 3px;
+}
+
+/* ===================================================================
+   FORM INPUTS
+   =================================================================== */
+.gis-input {
+  background: var(--bg-input);
+  border: 1px solid var(--border-steel);
+  border-radius: 3px;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: var(--text-main);
+  outline: none;
+  transition: border-color var(--trans-fast), box-shadow var(--trans-fast);
+  font-family: var(--font-sans);
+}
+
+.gis-input:focus {
+  border-color: var(--brand-cyan);
+  box-shadow: 0 0 0 2px rgba(6, 182, 212, 0.12);
+}
+
+.gis-input::placeholder { color: var(--text-muted); }
+
+/* ===================================================================
+   TABLES
+   =================================================================== */
+.gis-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.gis-table th {
+  padding: 8px 10px;
+  font-size: 9px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  border-bottom: 1px solid var(--border-subtle);
+  background: rgba(0, 0, 0, 0.3);
+  text-align: left;
+}
+
+.gis-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid rgba(0, 212, 255, 0.04);
+  color: var(--text-main);
+  vertical-align: middle;
+}
+
+.gis-table tr:hover td {
+  background-color: rgba(0, 212, 255, 0.03);
+}
+
+/* ===================================================================
+   ANIMATIONS
+   =================================================================== */
+@keyframes pulse-critical {
+  0%   { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.6); }
+  70%  { box-shadow: 0 0 0 8px rgba(239, 68, 68, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0); }
+}
+
+@keyframes pulse-live {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.7; }
+}
+
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.6; }
+}
+
+@keyframes scanline {
+  0%   { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+@keyframes blink-cursor {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0; }
+  to   { transform: translateX(0);    opacity: 1; }
+}
+
+@keyframes slideInLeft {
+  from { transform: translateX(-100%); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInScale {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(6, 182, 212, 0.3); }
+  50%       { box-shadow: 0 0 20px rgba(6, 182, 212, 0.6), 0 0 40px rgba(6, 182, 212, 0.2); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+.animate-fade-in    { animation: fadeIn var(--trans-normal) forwards; }
+.animate-scale-in   { animation: fadeInScale var(--trans-spring) forwards; }
+.animate-slide-right { animation: slideInRight var(--trans-normal) forwards; }
+.pulse-critical     { animation: pulse-critical 2s infinite; }
+.pulse-live         { animation: pulse-live 2s infinite; }
+.spin               { animation: spin 1s linear infinite; }
+
+/* ===================================================================
+   LAYOUT UTILITIES
+   =================================================================== */
+.flex-center  { display: flex; align-items: center; justify-content: center; }
+.flex-between { display: flex; align-items: center; justify-content: space-between; }
+.flex-col     { display: flex; flex-direction: column; }
+
+/* ===================================================================
+   THREAT LEVEL INDICATORS
+   =================================================================== */
+.threat-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.threat-dot-critical { background: #ef4444; box-shadow: 0 0 6px rgba(239, 68, 68, 0.6); }
+.threat-dot-high     { background: #f97316; box-shadow: 0 0 6px rgba(249, 115, 22, 0.5); }
+.threat-dot-moderate { background: #f59e0b; }
+.threat-dot-low      { background: #10b981; }
+
+/* ===================================================================
+   TACTICAL CROSSHAIR & MAP OVERLAYS
+   =================================================================== */
+.tactical-crosshair {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 400;
+}
+
+.crosshair-h {
+  position: absolute;
+  top: 50%; left: -20px; right: -20px;
+  height: 1px;
+  background: rgba(0, 212, 255, 0.4);
+  transform: translateY(-50%);
+}
+
+.crosshair-v {
+  position: absolute;
+  left: 50%; top: -20px; bottom: -20px;
+  width: 1px;
+  background: rgba(0, 212, 255, 0.4);
+  transform: translateX(-50%);
+}
+
+.crosshair-center {
+  width: 16px; height: 16px;
+  border: 1px solid rgba(0, 212, 255, 0.6);
+  border-radius: 50%;
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ===================================================================
+   STATUS INDICATORS
+   =================================================================== */
+.status-dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.status-online  { background: #10b981; box-shadow: 0 0 8px rgba(16, 185, 129, 0.6); animation: pulse-live 2s infinite; }
+.status-offline { background: #4b5563; }
+.status-warning { background: #f59e0b; box-shadow: 0 0 8px rgba(245, 158, 11, 0.5); animation: pulse-live 2s infinite; }
+.status-error   { background: #ef4444; box-shadow: 0 0 8px rgba(239, 68, 68, 0.6); animation: pulse-critical 2s infinite; }
+
+/* ===================================================================
+   INCIDENT REVIEW QUEUE ITEMS
+   =================================================================== */
+.review-queue-item {
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px solid var(--border-subtle);
+  border-radius: 3px;
+  padding: 10px 12px;
+  transition: all var(--trans-fast);
+  cursor: pointer;
+}
+
+.review-queue-item:hover {
+  background: rgba(0, 212, 255, 0.04);
+  border-color: var(--border-medium);
+}
+
+.review-queue-item.critical {
+  border-left: 2px solid #ef4444;
+}
+
+.review-queue-item.anomaly {
+  border-left: 2px solid #f59e0b;
+}
+
+/* ===================================================================
+   THERMAL VISUALIZATION CANVAS
+   =================================================================== */
+.thermal-recon-frame {
+  background: #0a0208;
+  border: 1px solid rgba(249, 115, 22, 0.2);
+  border-radius: 3px;
+  position: relative;
+  overflow: hidden;
+}
+
+.thermal-recon-frame::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(249, 115, 22, 0.4), transparent);
+}
+
+/* ===================================================================
+   MAP CONTAINER OVERRIDES
+   =================================================================== */
+.leaflet-container {
+  background: #0a1628 !important;
+  font-family: var(--font-sans) !important;
+}
+
+.leaflet-control-attribution {
+  background: rgba(3, 8, 20, 0.8) !important;
+  color: #4a5568 !important;
+  font-size: 9px !important;
+}
+
+.leaflet-control-attribution a { color: #6b7280 !important; }
+
+.leaflet-popup-content-wrapper {
+  background: var(--bg-elevated) !important;
+  border: 1px solid var(--border-tactical) !important;
+  border-radius: 4px !important;
+  box-shadow: var(--shadow-panel) !important;
+  color: var(--text-main) !important;
+}
+
+.leaflet-popup-tip {
+  background: var(--bg-elevated) !important;
+}
+
+.leaflet-popup-close-button {
+  color: var(--text-muted) !important;
+}
+
+/* ===================================================================
+   CLASSIFICATION COLOR UTILITIES
+   =================================================================== */
+.class-gas-flare   { color: var(--class-flare); }
+.class-ind-fire    { color: var(--class-fire); }
+.class-mining      { color: var(--class-mining); }
+.class-agri        { color: var(--class-agri); }
+.class-wildfire    { color: var(--class-wildfire); }
+
+/* ===================================================================
+   SHAP / RISK CONTRIBUTION BARS
+   =================================================================== */
+.contrib-bar {
+  height: 6px;
+  border-radius: 1px;
+  background: rgba(255, 255, 255, 0.06);
+  overflow: hidden;
+}
+
+.contrib-bar-fill {
+  height: 100%;
+  border-radius: 1px;
+  transition: width 0.5s ease;
+}
+
+/* ===================================================================
+   RESPONSIVE — TABLET & MOBILE
+   =================================================================== */
+@media (max-width: 1024px) {
+  html, body { font-size: 12px; }
+}
+
+@media (max-width: 768px) {
+  html, body { font-size: 12px; }
+  .hide-mobile { display: none !important; }
+}
+
+/* ===================================================================
+   CORNER DECORATIONS (Tactical Frame)
+   =================================================================== */
+.tactical-corner {
+  position: relative;
+}
+
+.tactical-corner::before,
+.tactical-corner::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-color: rgba(0, 212, 255, 0.3);
+  border-style: solid;
+}
+
+.tactical-corner::before {
+  top: 0; left: 0;
+  border-width: 1px 0 0 1px;
+}
+
+.tactical-corner::after {
+  bottom: 0; right: 0;
+  border-width: 0 1px 1px 0;
+}
+
+/* ===================================================================
+   NAV ACTIVE INDICATOR
+   =================================================================== */
+.nav-active-indicator {
+  position: absolute;
+  left: 0; top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 14px;
+  background: var(--brand-cyan);
+  border-radius: 0 1px 1px 0;
+  box-shadow: 0 0 8px var(--brand-cyan);
+}
+
+/* ===================================================================
+   DRAWER OVERLAY
+   =================================================================== */
+.drawer-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 200;
+  backdrop-filter: blur(2px);
+}
+
+.drawer-panel {
+  position: fixed;
+  top: 0; right: 0; bottom: 0;
+  background: var(--bg-sidebar);
+  border-left: 1px solid var(--border-tactical);
+  z-index: 201;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -8px 0 32px rgba(0, 0, 0, 0.7);
+  animation: slideInRight var(--trans-normal) forwards;
+}

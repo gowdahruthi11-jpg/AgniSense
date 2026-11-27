@@ -1,0 +1,67 @@
+[
+  {
+    "incident_id": "INC_GUJ_2020_001",
+    "facility_name": "Yashashvi Rasayan Chemical Plant Explosion & Fire (Dahej)",
+    "latitude": 21.7080,
+    "longitude": 72.5890,
+    "incident_start_utc": "2020-06-03T06:00:00Z",
+    "incident_end_utc": "2020-06-04T02:00:00Z",
+    "registry": "DISHA_OFFICIAL_INQUIRY_2020",
+    "severity": "catastrophic",
+    "region": "Gujarat",
+    "verification_source": "Gujarat State Disaster Management Authority / PESO Inquiry Report 2020",
+    "confidence": 0.99
+  },
+  {
+    "incident_id": "INC_GUJ_2021_001",
+    "facility_name": "Surat Hazira Petrochemical Storage Chemical Tank Fire",
+    "latitude": 21.1250,
+    "longitude": 72.6520,
+    "incident_start_utc": "2021-11-27T08:00:00Z",
+    "incident_end_utc": "2021-11-28T04:00:00Z",
+    "registry": "PESO_HAZMAT_DISCLOSURE",
+    "severity": "major",
+    "region": "Gujarat",
+    "verification_source": "Directorate of Industrial Safety and Health (DISH) Gujarat",
+    "confidence": 0.98
+  },
+  {
+    "incident_id": "INC_GUJ_2022_001",
+    "facility_name": "Panoli Chemical Industrial Area Solvent Tank Reaction Runaway",
+    "latitude": 21.5350,
+    "longitude": 72.9720,
+    "incident_start_utc": "2022-04-11T16:00:00Z",
+    "incident_end_utc": "2022-04-12T08:00:00Z",
+    "registry": "CSB_EMARS_HARMONIZED",
+    "severity": "major",
+    "region": "Gujarat",
+    "verification_source": "Joint Environmental Regulatory Inspection Log SFD/2022-PN",
+    "confidence": 0.96
+  },
+  {
+    "incident_id": "INC_MAH_2023_001",
+    "facility_name": "Rasayani Chemical Complex Multi-Reactor Chemical Fire",
+    "latitude": 18.8980,
+    "longitude": 73.1750,
+    "incident_start_utc": "2023-02-18T10:00:00Z",
+    "incident_end_utc": "2023-02-19T06:00:00Z",
+    "registry": "MAHARASHTRA_DISHA_LOG",
+    "severity": "major",
+    "region": "Maharashtra",
+    "verification_source": "Maharashtra Industrial Development Corporation (MIDC) Incident Report",
+    "confidence": 0.96
+  },
+  {
+    "incident_id": "INC_GUJ_2025_001",
+    "facility_name": "Dahej Petrochemical Storage Tank Fire",
+    "latitude": 21.7120,
+    "longitude": 72.5760,
+    "incident_start_utc": "2025-10-14T04:00:00Z",
+    "incident_end_utc": "2025-10-15T02:00:00Z",
+    "registry": "DISHA_REGULATORY_DISCLOSURE",
+    "severity": "major",
+    "region": "Gujarat",
+    "verification_source": "State Fire Directorate Report No. SFD/2025/DH-41",
+    "confidence": 0.98
+  }
+]

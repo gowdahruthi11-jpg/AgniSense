@@ -1,0 +1,33 @@
+{
+  "candidate_version": "candidate_worldcover_categorical_v1",
+  "timestamp": "2026-09-12T15:00:00Z",
+  "dataset_records": 57,
+  "categorical_feature": "land_cover_code",
+  "categorical_encoding": "pandas.CategoricalDtype(unordered) + enable_categorical=True",
+  "binary_model_artifact": "C:\\Users\\Acer\\Desktop\\Hrit\\backend\\models\\xgboost\\candidates\\worldcover_categorical\\model_binary_worldcover.json",
+  "multiclass_model_artifact": "C:\\Users\\Acer\\Desktop\\Hrit\\backend\\models\\xgboost\\candidates\\worldcover_categorical\\model_multiclass_worldcover.json",
+  "binary_hyperparameters": {
+    "n_estimators": 50,
+    "max_depth": 3,
+    "learning_rate": 0.08,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 2,
+    "scale_pos_weight": 1.25,
+    "enable_categorical": true
+  },
+  "multiclass_hyperparameters": {
+    "n_estimators": 60,
+    "max_depth": 3,
+    "learning_rate": 0.08,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 2,
+    "num_class": 4,
+    "enable_categorical": true
+  },
+  "worldcover_feature_usage": {
+    "binary_used": true,
+    "multiclass_used": true
+  }
+}

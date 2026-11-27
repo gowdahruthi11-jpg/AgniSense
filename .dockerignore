@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.tmp/
+.git/
+.gitignore
+.env
+.env.local
+.env.*.local
+*.log
+backend/
+src_backup_ui/

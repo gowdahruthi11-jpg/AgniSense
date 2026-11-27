@@ -1,0 +1,1203 @@
+{
+  "study_name": "representative_shap_explanations",
+  "dataset_records_total": 57,
+  "cases": {
+    "1_correct_gas_flare": {
+      "event_id": "FIRMS_20_4de0a23118a165ebd6e3",
+      "model_type": "binary_xgboost",
+      "model_version": "1.0.0",
+      "dataset_version": "2.0.0",
+      "predicted_class": "GAS_FLARE",
+      "predicted_probability": 0.7123,
+      "base_value": 0.02808,
+      "margin": 0.90649,
+      "additivity_verified": true,
+      "feature_values": {
+        "latitude": 21.7052,
+        "longitude": 72.5818,
+        "frp": 29.5,
+        "bright_ti4": 364.2,
+        "bright_t31": 300.1,
+        "bright_differential": 64.1,
+        "confidence_encoded": 2.0,
+        "daynight_encoded": 1.0,
+        "facility_distance_km": 0.779,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 1.0,
+        "land_cover_code": 0.0
+      },
+      "shap_values": {
+        "latitude": -0.025491461157798767,
+        "longitude": 0.25256064534187317,
+        "frp": 0.09608568251132965,
+        "bright_ti4": 0.0,
+        "bright_t31": 1.0079119205474854,
+        "bright_differential": 0.5232504606246948,
+        "confidence_encoded": 0.0,
+        "daynight_encoded": 0.0,
+        "facility_distance_km": -0.9759054780006409,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 0.0,
+        "land_cover_code": 0.0
+      },
+      "absolute_shap_rank": [
+        {
+          "feature": "bright_t31",
+          "shap_value": 1.00791,
+          "abs_shap": 1.00791
+        },
+        {
+          "feature": "facility_distance_km",
+          "shap_value": -0.97591,
+          "abs_shap": 0.97591
+        },
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.52325,
+          "abs_shap": 0.52325
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.25256,
+          "abs_shap": 0.25256
+        },
+        {
+          "feature": "frp",
+          "shap_value": 0.09609,
+          "abs_shap": 0.09609
+        },
+        {
+          "feature": "latitude",
+          "shap_value": -0.02549,
+          "abs_shap": 0.02549
+        },
+        {
+          "feature": "bright_ti4",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "confidence_encoded",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "daynight_encoded",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "is_within_facility",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "persistence_7d",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "persistence_30d",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "night_ratio",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "baseline_deviation",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "land_cover_code",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        }
+      ],
+      "top_positive_features": [
+        {
+          "feature": "bright_t31",
+          "shap_value": 1.00791,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        },
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.52325,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.25256,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        },
+        {
+          "feature": "frp",
+          "shap_value": 0.09609,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "facility_distance_km",
+          "shap_value": -0.97591,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        },
+        {
+          "feature": "latitude",
+          "shap_value": -0.02549,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        }
+      ],
+      "explanation_scope": "XGBoost Classification Contribution (Strictly separate from 0-100 Risk Score)",
+      "case_description": "True Positive: Verified nocturnal gas flare in Ankleshwar/Dahej industrial cluster correctly identified by XGBoost."
+    },
+    "2_incorrect_gas_flare_false_negative": {
+      "event_id": "FIRMS_21_0d02af6d6b248d697e7d",
+      "model_type": "binary_xgboost",
+      "model_version": "1.0.0",
+      "dataset_version": "2.0.0",
+      "predicted_class": "NON_FLARE",
+      "predicted_probability": 0.5522,
+      "base_value": 0.02808,
+      "margin": -0.20959,
+      "additivity_verified": true,
+      "feature_values": {
+        "latitude": 21.7053,
+        "longitude": 72.5819,
+        "frp": 33.1,
+        "bright_ti4": 368.0,
+        "bright_t31": 302.4,
+        "bright_differential": 65.6,
+        "confidence_encoded": 2.0,
+        "daynight_encoded": 1.0,
+        "facility_distance_km": 0.77,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 1.0,
+        "land_cover_code": 0.0
+      },
+      "shap_values": {
+        "latitude": -0.025491461157798767,
+        "longitude": 0.2787207365036011,
+        "frp": 0.09608568251132965,
+        "bright_ti4": 0.0,
+        "bright_t31": -0.15660664439201355,
+        "bright_differential": 0.5689151883125305,
+        "confidence_encoded": 0.0,
+        "daynight_encoded": 0.0,
+        "facility_distance_km": -0.9992935061454773,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 0.0,
+        "land_cover_code": 0.0
+      },
+      "absolute_shap_rank": [
+        {
+          "feature": "facility_distance_km",
+          "shap_value": -0.99929,
+          "abs_shap": 0.99929
+        },
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.56892,
+          "abs_shap": 0.56892
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.27872,
+          "abs_shap": 0.27872
+        },
+        {
+          "feature": "bright_t31",
+          "shap_value": -0.15661,
+          "abs_shap": 0.15661
+        },
+        {
+          "feature": "frp",
+          "shap_value": 0.09609,
+          "abs_shap": 0.09609
+        },
+        {
+          "feature": "latitude",
+          "shap_value": -0.02549,
+          "abs_shap": 0.02549
+        },
+        {
+          "feature": "bright_ti4",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "confidence_encoded",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "daynight_encoded",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "is_within_facility",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "persistence_7d",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "persistence_30d",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "night_ratio",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "baseline_deviation",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "land_cover_code",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        }
+      ],
+      "top_positive_features": [
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.56892,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.27872,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        },
+        {
+          "feature": "frp",
+          "shap_value": 0.09609,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "facility_distance_km",
+          "shap_value": -0.99929,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        },
+        {
+          "feature": "bright_t31",
+          "shap_value": -0.15661,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        },
+        {
+          "feature": "latitude",
+          "shap_value": -0.02549,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        }
+      ],
+      "explanation_scope": "XGBoost Classification Contribution (Strictly separate from 0-100 Risk Score)",
+      "case_description": "False Negative: Gas flare misclassified as NON_FLARE. Daytime pass with marginal thermal persistence where decision tree routed along daytime background branch."
+    },
+    "3_correct_non_flare": {
+      "event_id": "FIRMS_N_5e488146ec3d1e4a74ca",
+      "model_type": "binary_xgboost",
+      "model_version": "1.0.0",
+      "dataset_version": "2.0.0",
+      "predicted_class": "NON_FLARE",
+      "predicted_probability": 0.774,
+      "base_value": 0.02808,
+      "margin": -1.23108,
+      "additivity_verified": true,
+      "feature_values": {
+        "latitude": 21.7082,
+        "longitude": 72.5892,
+        "frp": 185.0,
+        "bright_ti4": 382.4,
+        "bright_t31": 318.5,
+        "bright_differential": 63.9,
+        "confidence_encoded": 2.0,
+        "daynight_encoded": 0.0,
+        "facility_distance_km": 1.04,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 1.0,
+        "land_cover_code": 0.0
+      },
+      "shap_values": {
+        "latitude": -0.025491461157798767,
+        "longitude": 0.24129919707775116,
+        "frp": -0.11241959035396576,
+        "bright_ti4": 0.0,
+        "bright_t31": -0.8826289176940918,
+        "bright_differential": 0.5342332720756531,
+        "confidence_encoded": 0.0,
+        "daynight_encoded": 0.0,
+        "facility_distance_km": -1.0141514539718628,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 0.0,
+        "land_cover_code": 0.0
+      },
+      "absolute_shap_rank": [
+        {
+          "feature": "facility_distance_km",
+          "shap_value": -1.01415,
+          "abs_shap": 1.01415
+        },
+        {
+          "feature": "bright_t31",
+          "shap_value": -0.88263,
+          "abs_shap": 0.88263
+        },
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.53423,
+          "abs_shap": 0.53423
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.2413,
+          "abs_shap": 0.2413
+        },
+        {
+          "feature": "frp",
+          "shap_value": -0.11242,
+          "abs_shap": 0.11242
+        },
+        {
+          "feature": "latitude",
+          "shap_value": -0.02549,
+          "abs_shap": 0.02549
+        },
+        {
+          "feature": "bright_ti4",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "confidence_encoded",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "daynight_encoded",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "is_within_facility",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "persistence_7d",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "persistence_30d",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "night_ratio",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "baseline_deviation",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        },
+        {
+          "feature": "land_cover_code",
+          "shap_value": 0.0,
+          "abs_shap": 0.0
+        }
+      ],
+      "top_positive_features": [
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.53423,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.2413,
+          "interpretation": "Pushes classification toward GAS_FLARE"
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "facility_distance_km",
+          "shap_value": -1.01415,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        },
+        {
+          "feature": "bright_t31",
+          "shap_value": -0.88263,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        },
+        {
+          "feature": "frp",
+          "shap_value": -0.11242,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        },
+        {
+          "feature": "latitude",
+          "shap_value": -0.02549,
+          "interpretation": "Pushes classification toward NON_FLARE"
+        }
+      ],
+      "explanation_scope": "XGBoost Classification Contribution (Strictly separate from 0-100 Risk Score)",
+      "case_description": "True Negative: Verified INDUSTRIAL_FIRE event correctly classified as NON_FLARE."
+    },
+    "representative_mining": {
+      "event_id": "FIRMS_20_2c7ef2e5c55063f71265",
+      "model_type": "multiclass_xgboost",
+      "model_version": "1.0.0",
+      "dataset_version": "2.0.0",
+      "predicted_class": "MINING",
+      "predicted_probability": 0.8052,
+      "class_probabilities": {
+        "GAS_FLARE": 0.1395,
+        "MINING": 0.8052,
+        "WILDFIRE": 0.0289,
+        "INDUSTRIAL_FIRE": 0.0264
+      },
+      "class_order": [
+        "GAS_FLARE",
+        "MINING",
+        "WILDFIRE",
+        "INDUSTRIAL_FIRE"
+      ],
+      "additivity_verified": true,
+      "feature_values": {
+        "latitude": 20.9522,
+        "longitude": 85.2153,
+        "frp": 24.8,
+        "bright_ti4": 351.0,
+        "bright_t31": 304.5,
+        "bright_differential": 46.5,
+        "confidence_encoded": 1.0,
+        "daynight_encoded": 0.0,
+        "facility_distance_km": 0.038,
+        "is_within_facility": 1.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 1.0,
+        "land_cover_code": 0.0
+      },
+      "top_positive_features": [
+        {
+          "feature": "bright_differential",
+          "shap_value": 1.6442
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.24878
+        },
+        {
+          "feature": "frp",
+          "shap_value": 0.10898
+        },
+        {
+          "feature": "facility_distance_km",
+          "shap_value": 0.01652
+        },
+        {
+          "feature": "bright_ti4",
+          "shap_value": 0.0099
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "bright_t31",
+          "shap_value": -0.0032
+        }
+      ],
+      "per_class_shap": {
+        "GAS_FLARE": {
+          "base_value": -0.00882,
+          "margin": 0.23847,
+          "shap_values": {
+            "latitude": 0.01025,
+            "longitude": -0.28113,
+            "frp": 0.03499,
+            "bright_ti4": 0.0,
+            "bright_t31": -0.28694,
+            "bright_differential": -0.10626,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": 0.81713,
+            "is_within_facility": 0.05925,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "facility_distance_km",
+              "shap_value": 0.81713
+            },
+            {
+              "feature": "is_within_facility",
+              "shap_value": 0.05925
+            },
+            {
+              "feature": "frp",
+              "shap_value": 0.03499
+            },
+            {
+              "feature": "latitude",
+              "shap_value": 0.01025
+            },
+            {
+              "feature": "bright_ti4",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "MINING": {
+          "base_value": -0.03358,
+          "margin": 1.99161,
+          "shap_values": {
+            "latitude": 0.0,
+            "longitude": 0.24878,
+            "frp": 0.10898,
+            "bright_ti4": 0.0099,
+            "bright_t31": -0.0032,
+            "bright_differential": 1.6442,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": 0.01652,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "bright_differential",
+              "shap_value": 1.6442
+            },
+            {
+              "feature": "longitude",
+              "shap_value": 0.24878
+            },
+            {
+              "feature": "frp",
+              "shap_value": 0.10898
+            },
+            {
+              "feature": "facility_distance_km",
+              "shap_value": 0.01652
+            },
+            {
+              "feature": "bright_ti4",
+              "shap_value": 0.0099
+            }
+          ]
+        },
+        "WILDFIRE": {
+          "base_value": -0.11797,
+          "margin": -1.33475,
+          "shap_values": {
+            "latitude": 0.0,
+            "longitude": 0.06267,
+            "frp": 0.0,
+            "bright_ti4": 0.0,
+            "bright_t31": -0.87346,
+            "bright_differential": -0.37745,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": -0.02854,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "longitude",
+              "shap_value": 0.06267
+            },
+            {
+              "feature": "latitude",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "frp",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "bright_ti4",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "INDUSTRIAL_FIRE": {
+          "base_value": -0.13849,
+          "margin": -1.42447,
+          "shap_values": {
+            "latitude": 0.05972,
+            "longitude": -0.03336,
+            "frp": -0.85161,
+            "bright_ti4": -0.02329,
+            "bright_t31": -0.38438,
+            "bright_differential": -0.02742,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": 0.0,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": -0.02563,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "latitude",
+              "shap_value": 0.05972
+            },
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "daynight_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "facility_distance_km",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "is_within_facility",
+              "shap_value": 0.0
+            }
+          ]
+        }
+      },
+      "explanation_scope": "XGBoost Classification Contribution (Strictly separate from 0-100 Risk Score)",
+      "case_description": "Representative MINING observation from verified reference catalog. Shows multiclass SHAP attribution driving class assignment."
+    },
+    "representative_wildfire": {
+      "event_id": "FIRMS_20_55fe04a598fecbc9bce9",
+      "model_type": "multiclass_xgboost",
+      "model_version": "1.0.0",
+      "dataset_version": "2.0.0",
+      "predicted_class": "WILDFIRE",
+      "predicted_probability": 0.9007,
+      "class_probabilities": {
+        "GAS_FLARE": 0.0313,
+        "MINING": 0.0398,
+        "WILDFIRE": 0.9007,
+        "INDUSTRIAL_FIRE": 0.0282
+      },
+      "class_order": [
+        "GAS_FLARE",
+        "MINING",
+        "WILDFIRE",
+        "INDUSTRIAL_FIRE"
+      ],
+      "additivity_verified": true,
+      "feature_values": {
+        "latitude": 21.8502,
+        "longitude": 86.3503,
+        "frp": 75.0,
+        "bright_ti4": 362.0,
+        "bright_t31": null,
+        "bright_differential": null,
+        "confidence_encoded": 2.0,
+        "daynight_encoded": 0.0,
+        "facility_distance_km": 154.237,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 1.0,
+        "land_cover_code": 10.0
+      },
+      "top_positive_features": [
+        {
+          "feature": "bright_t31",
+          "shap_value": 1.21745
+        },
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.70506
+        },
+        {
+          "feature": "facility_distance_km",
+          "shap_value": 0.09838
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.06267
+        }
+      ],
+      "top_negative_features": [],
+      "per_class_shap": {
+        "GAS_FLARE": {
+          "base_value": -0.00882,
+          "margin": -1.39542,
+          "shap_values": {
+            "latitude": -0.00087,
+            "longitude": -0.22914,
+            "frp": -0.04311,
+            "bright_ti4": 0.0,
+            "bright_t31": -0.49267,
+            "bright_differential": -0.04329,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": -0.53328,
+            "is_within_facility": -0.04424,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "bright_ti4",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "daynight_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "persistence_7d",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "persistence_30d",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "MINING": {
+          "base_value": -0.03358,
+          "margin": -1.15251,
+          "shap_values": {
+            "latitude": 0.0,
+            "longitude": 0.20008,
+            "frp": -0.0916,
+            "bright_ti4": -0.00979,
+            "bright_t31": 0.00888,
+            "bright_differential": -1.21176,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": -0.01475,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "longitude",
+              "shap_value": 0.20008
+            },
+            {
+              "feature": "bright_t31",
+              "shap_value": 0.00888
+            },
+            {
+              "feature": "latitude",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "daynight_encoded",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "WILDFIRE": {
+          "base_value": -0.11797,
+          "margin": 1.96559,
+          "shap_values": {
+            "latitude": 0.0,
+            "longitude": 0.06267,
+            "frp": 0.0,
+            "bright_ti4": 0.0,
+            "bright_t31": 1.21745,
+            "bright_differential": 0.70506,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": 0.09838,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "bright_t31",
+              "shap_value": 1.21745
+            },
+            {
+              "feature": "bright_differential",
+              "shap_value": 0.70506
+            },
+            {
+              "feature": "facility_distance_km",
+              "shap_value": 0.09838
+            },
+            {
+              "feature": "longitude",
+              "shap_value": 0.06267
+            },
+            {
+              "feature": "latitude",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "INDUSTRIAL_FIRE": {
+          "base_value": -0.13849,
+          "margin": -1.49958,
+          "shap_values": {
+            "latitude": -0.06291,
+            "longitude": -0.03336,
+            "frp": -0.80409,
+            "bright_ti4": -0.02329,
+            "bright_t31": -0.38438,
+            "bright_differential": -0.02742,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": 0.0,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": -0.02563,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "daynight_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "facility_distance_km",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "is_within_facility",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "persistence_7d",
+              "shap_value": 0.0
+            }
+          ]
+        }
+      },
+      "explanation_scope": "XGBoost Classification Contribution (Strictly separate from 0-100 Risk Score)",
+      "case_description": "Representative WILDFIRE observation from verified reference catalog. Shows multiclass SHAP attribution driving class assignment."
+    },
+    "representative_industrial_fire": {
+      "event_id": "FIRMS_N_5e488146ec3d1e4a74ca",
+      "model_type": "multiclass_xgboost",
+      "model_version": "1.0.0",
+      "dataset_version": "2.0.0",
+      "predicted_class": "INDUSTRIAL_FIRE",
+      "predicted_probability": 0.8324,
+      "class_probabilities": {
+        "GAS_FLARE": 0.0779,
+        "MINING": 0.0402,
+        "WILDFIRE": 0.0495,
+        "INDUSTRIAL_FIRE": 0.8324
+      },
+      "class_order": [
+        "GAS_FLARE",
+        "MINING",
+        "WILDFIRE",
+        "INDUSTRIAL_FIRE"
+      ],
+      "additivity_verified": true,
+      "feature_values": {
+        "latitude": 21.7082,
+        "longitude": 72.5892,
+        "frp": 185.0,
+        "bright_ti4": 382.4,
+        "bright_t31": 318.5,
+        "bright_differential": 63.9,
+        "confidence_encoded": 2.0,
+        "daynight_encoded": 0.0,
+        "facility_distance_km": 1.04,
+        "is_within_facility": 0.0,
+        "persistence_7d": 0.0,
+        "persistence_30d": 0.0,
+        "night_ratio": 0.0,
+        "baseline_deviation": 1.0,
+        "land_cover_code": 0.0
+      },
+      "top_positive_features": [
+        {
+          "feature": "frp",
+          "shap_value": 1.16946
+        },
+        {
+          "feature": "bright_t31",
+          "shap_value": 0.43668
+        },
+        {
+          "feature": "bright_ti4",
+          "shap_value": 0.04079
+        },
+        {
+          "feature": "longitude",
+          "shap_value": 0.0354
+        },
+        {
+          "feature": "bright_differential",
+          "shap_value": 0.02741
+        }
+      ],
+      "top_negative_features": [
+        {
+          "feature": "latitude",
+          "shap_value": -0.06291
+        },
+        {
+          "feature": "night_ratio",
+          "shap_value": -0.02563
+        }
+      ],
+      "per_class_shap": {
+        "GAS_FLARE": {
+          "base_value": -0.00882,
+          "margin": -0.88655,
+          "shap_values": {
+            "latitude": -0.00243,
+            "longitude": 0.24587,
+            "frp": -0.0629,
+            "bright_ti4": 0.0,
+            "bright_t31": -0.52268,
+            "bright_differential": 0.09017,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": -0.55913,
+            "is_within_facility": -0.06663,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "longitude",
+              "shap_value": 0.24587
+            },
+            {
+              "feature": "bright_differential",
+              "shap_value": 0.09017
+            },
+            {
+              "feature": "bright_ti4",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "daynight_encoded",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "MINING": {
+          "base_value": -0.03358,
+          "margin": -1.54733,
+          "shap_values": {
+            "latitude": 0.0,
+            "longitude": -0.25569,
+            "frp": -0.04677,
+            "bright_ti4": -0.00979,
+            "bright_t31": 0.00888,
+            "bright_differential": -1.21648,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": 0.00609,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "bright_t31",
+              "shap_value": 0.00888
+            },
+            {
+              "feature": "facility_distance_km",
+              "shap_value": 0.00609
+            },
+            {
+              "feature": "latitude",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "daynight_encoded",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "WILDFIRE": {
+          "base_value": -0.11797,
+          "margin": -1.3394,
+          "shap_values": {
+            "latitude": 0.0,
+            "longitude": -0.06079,
+            "frp": 0.0,
+            "bright_ti4": 0.0,
+            "bright_t31": -0.75465,
+            "bright_differential": -0.37745,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": -0.02854,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": 0.0,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "latitude",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "frp",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "bright_ti4",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "confidence_encoded",
+              "shap_value": 0.0
+            },
+            {
+              "feature": "daynight_encoded",
+              "shap_value": 0.0
+            }
+          ]
+        },
+        "INDUSTRIAL_FIRE": {
+          "base_value": -0.13849,
+          "margin": 1.4827,
+          "shap_values": {
+            "latitude": -0.06291,
+            "longitude": 0.0354,
+            "frp": 1.16946,
+            "bright_ti4": 0.04079,
+            "bright_t31": 0.43668,
+            "bright_differential": 0.02741,
+            "confidence_encoded": 0.0,
+            "daynight_encoded": 0.0,
+            "facility_distance_km": 0.0,
+            "is_within_facility": 0.0,
+            "persistence_7d": 0.0,
+            "persistence_30d": 0.0,
+            "night_ratio": -0.02563,
+            "baseline_deviation": 0.0,
+            "land_cover_code": 0.0
+          },
+          "top_contributing_features": [
+            {
+              "feature": "frp",
+              "shap_value": 1.16946
+            },
+            {
+              "feature": "bright_t31",
+              "shap_value": 0.43668
+            },
+            {
+              "feature": "bright_ti4",
+              "shap_value": 0.04079
+            },
+            {
+              "feature": "longitude",
+              "shap_value": 0.0354
+            },
+            {
+              "feature": "bright_differential",
+              "shap_value": 0.02741
+            }
+          ]
+        }
+      },
+      "explanation_scope": "XGBoost Classification Contribution (Strictly separate from 0-100 Risk Score)",
+      "case_description": "Representative INDUSTRIAL_FIRE observation from verified reference catalog. Shows multiclass SHAP attribution driving class assignment."
+    }
+  },
+  "dataset_sha256": "9974914e1875549a1424afd10e402c18d18060ce3fb46c8431bcfb57781536dd",
+  "shap_version": "0.52.0"
+}

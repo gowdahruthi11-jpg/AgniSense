@@ -1,0 +1,41 @@
+[
+  {
+    "fire_id": "MCD64_GUJ_2025_001",
+    "name": "Shoolpaneshwar Wildlife Sanctuary Forest Fire Tract",
+    "centroid_latitude": 21.6850,
+    "centroid_longitude": 73.4900,
+    "radius_km": 2.5,
+    "burn_date_start": "2025-12-05T00:00:00Z",
+    "burn_date_end": "2025-12-08T23:59:59Z",
+    "sensor_product": "MODIS_MCD64A1_C6.1",
+    "land_cover_type": "deciduous_forest",
+    "region": "Gujarat",
+    "confidence": 0.90
+  },
+  {
+    "fire_id": "MCD64_ODI_2021_001",
+    "name": "Similipal Tiger Reserve Core Forest Fire Complex",
+    "centroid_latitude": 21.8500,
+    "centroid_longitude": 86.3500,
+    "radius_km": 4.0,
+    "burn_date_start": "2021-03-01T00:00:00Z",
+    "burn_date_end": "2021-03-10T23:59:59Z",
+    "sensor_product": "MODIS_MCD64A1_C6.1",
+    "land_cover_type": "dense_moist_deciduous_forest",
+    "region": "Odisha",
+    "confidence": 0.96
+  },
+  {
+    "fire_id": "MCD64_SAT_2022_001",
+    "name": "Satpura National Park / Range Canopy Fire",
+    "centroid_latitude": 22.4500,
+    "centroid_longitude": 78.2500,
+    "radius_km": 3.5,
+    "burn_date_start": "2022-03-22T00:00:00Z",
+    "burn_date_end": "2022-03-28T23:59:59Z",
+    "sensor_product": "MODIS_MCD64A1_C6.1",
+    "land_cover_type": "dry_deciduous_forest",
+    "region": "Central_Satpura",
+    "confidence": 0.92
+  }
+]

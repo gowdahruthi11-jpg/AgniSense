@@ -1,0 +1,295 @@
+{
+  "evaluation_version": "1.0.0",
+  "dataset_version": "2.0.0",
+  "dataset_sha256": "9974914e1875549a1424afd10e402c18d18060ce3fb46c8431bcfb57781536dd",
+  "seed": 42,
+  "environment": {
+    "python": "3.14.7",
+    "xgboost": "3.4.1",
+    "scikit_learn": "1.9.1"
+  },
+  "primary_binary_experiment": {
+    "experiment_name": "primary_binary_flare_classification",
+    "model_artifact": "C:\\Users\\Acer\\Desktop\\Hrit\\backend\\models\\xgboost\\model_binary.json",
+    "features": [
+      "latitude",
+      "longitude",
+      "frp",
+      "bright_ti4",
+      "bright_t31",
+      "bright_differential",
+      "confidence_encoded",
+      "daynight_encoded",
+      "facility_distance_km",
+      "is_within_facility",
+      "persistence_7d",
+      "persistence_30d",
+      "night_ratio",
+      "baseline_deviation",
+      "land_cover_code"
+    ],
+    "split_metadata": {
+      "strategy": "GroupedSpatialSplitter",
+      "seed": 42,
+      "train_groups": [
+        "facility_FAC_CHH_KORBA",
+        "facility_FAC_GUJ_ANKLESHWAR",
+        "facility_FAC_GUJ_DAHEJ",
+        "facility_FAC_GUJ_JAMNAGAR",
+        "facility_FAC_JHK_JHARIA",
+        "facility_FAC_MAH_RASAYANI",
+        "facility_FAC_MAH_TROMBAY",
+        "facility_FAC_MAH_URAN",
+        "grid_21.1_72.7",
+        "grid_21.4_73.1",
+        "grid_21.5_73.0",
+        "grid_21.7_73.0",
+        "grid_21.7_73.2",
+        "grid_21.8_86.3",
+        "grid_21.9_86.4"
+      ],
+      "val_groups": [
+        "facility_FAC_GUJ_HAZIRA",
+        "grid_22.4_78.2",
+        "grid_22.5_78.3"
+      ],
+      "test_groups": [
+        "facility_FAC_ODI_TALCHER",
+        "grid_21.7_72.6",
+        "grid_21.7_73.5"
+      ],
+      "train_count": 36,
+      "val_count": 8,
+      "test_count": 13
+    },
+    "train_support": {
+      "total": 36,
+      "positive": 16,
+      "negative": 20
+    },
+    "test_support": {
+      "total": 13,
+      "GAS_FLARE": 4,
+      "NON_FLARE": 9
+    },
+    "xgboost_metrics": {
+      "accuracy": 0.9231,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "confusion_matrix": [
+        [
+          9,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "NON_FLARE",
+        "GAS_FLARE"
+      ],
+      "support": {
+        "total": 13,
+        "GAS_FLARE": 4,
+        "NON_FLARE": 9
+      },
+      "statistical_stability_note": "Small sample size: metrics have wide confidence intervals"
+    },
+    "baseline_metrics": {
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "roc_auc": null,
+      "pr_auc": null,
+      "confusion_matrix": [
+        [
+          9,
+          0
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "confusion_matrix_labels": [
+        "NON_FLARE",
+        "GAS_FLARE"
+      ],
+      "support": {
+        "total": 13,
+        "GAS_FLARE": 4,
+        "NON_FLARE": 9
+      },
+      "statistical_stability_note": "Small sample size: metrics have wide confidence intervals",
+      "baseline_name": "Deterministic_Physical_Planck_Heuristic",
+      "rule_description": "daynight==1 AND facility_distance_km<=1.0 AND bright_ti4>=350.0K"
+    },
+    "hyperparameters": {
+      "experiment_type": "binary",
+      "n_estimators": 50,
+      "max_depth": 3,
+      "learning_rate": 0.08,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "min_child_weight": 2,
+      "scale_pos_weight": 1.25,
+      "seed": 42,
+      "missing_value_strategy": "native_xgboost_nan"
+    }
+  },
+  "secondary_multiclass_experiment": {
+    "experiment_name": "secondary_4class_classification_limited_data",
+    "model_artifact": "C:\\Users\\Acer\\Desktop\\Hrit\\backend\\models\\xgboost\\model_multiclass.json",
+    "classes": [
+      "GAS_FLARE",
+      "MINING",
+      "WILDFIRE",
+      "INDUSTRIAL_FIRE"
+    ],
+    "features": [
+      "latitude",
+      "longitude",
+      "frp",
+      "bright_ti4",
+      "bright_t31",
+      "bright_differential",
+      "confidence_encoded",
+      "daynight_encoded",
+      "facility_distance_km",
+      "is_within_facility",
+      "persistence_7d",
+      "persistence_30d",
+      "night_ratio",
+      "baseline_deviation",
+      "land_cover_code"
+    ],
+    "split_metadata": {
+      "strategy": "GroupedSpatialSplitter",
+      "seed": 42,
+      "train_groups": [
+        "facility_FAC_GUJ_ANKLESHWAR",
+        "facility_FAC_GUJ_JAMNAGAR",
+        "facility_FAC_JHK_JHARIA",
+        "facility_FAC_MAH_RASAYANI",
+        "facility_FAC_MAH_TROMBAY",
+        "facility_FAC_MAH_URAN",
+        "grid_21.1_72.7",
+        "grid_21.4_73.1",
+        "grid_21.5_73.0",
+        "grid_21.7_73.0",
+        "grid_21.7_73.2",
+        "grid_21.8_86.3",
+        "grid_21.9_86.4",
+        "grid_22.5_78.3"
+      ],
+      "val_groups": [
+        "facility_FAC_GUJ_HAZIRA",
+        "facility_FAC_ODI_TALCHER",
+        "grid_21.7_73.5"
+      ],
+      "test_groups": [
+        "facility_FAC_CHH_KORBA",
+        "facility_FAC_GUJ_DAHEJ",
+        "grid_21.7_72.6",
+        "grid_22.4_78.2"
+      ],
+      "train_count": 33,
+      "val_count": 12,
+      "test_count": 12
+    },
+    "train_support": {
+      "GAS_FLARE": 16,
+      "MINING": 8,
+      "WILDFIRE": 5,
+      "INDUSTRIAL_FIRE": 4
+    },
+    "test_support": {
+      "GAS_FLARE": 4,
+      "MINING": 3,
+      "WILDFIRE": 1,
+      "INDUSTRIAL_FIRE": 4
+    },
+    "metrics": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "weighted_f1": 1.0,
+      "per_class": {
+        "GAS_FLARE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        },
+        "MINING": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 3
+        },
+        "WILDFIRE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "INDUSTRIAL_FIRE": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 4
+        }
+      },
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4
+        ]
+      ],
+      "class_labels": [
+        "GAS_FLARE",
+        "MINING",
+        "WILDFIRE",
+        "INDUSTRIAL_FIRE"
+      ],
+      "total_support": 12
+    },
+    "hyperparameters": {
+      "experiment_type": "multiclass",
+      "n_estimators": 50,
+      "max_depth": 3,
+      "learning_rate": 0.08,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "min_child_weight": 2,
+      "scale_pos_weight": null,
+      "seed": 42,
+      "missing_value_strategy": "native_xgboost_nan"
+    }
+  }
+}

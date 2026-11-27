@@ -1,0 +1,98 @@
+[
+  {
+    "cluster_id": "VNF_FLARE_GUJ_001",
+    "name": "Hazira ONGC / Shell LNG Flare Complex",
+    "latitude": 21.1180,
+    "longitude": 72.6450,
+    "combustion_temperature_k": 1720.0,
+    "radiant_heat_mw": 32.5,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "continuous",
+    "region": "Gujarat",
+    "confidence": 0.95
+  },
+  {
+    "cluster_id": "VNF_FLARE_GUJ_002",
+    "name": "Dahej Petrochemical Complex Flare Stack",
+    "latitude": 21.7050,
+    "longitude": 72.5820,
+    "combustion_temperature_k": 1640.0,
+    "radiant_heat_mw": 28.0,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "continuous",
+    "region": "Gujarat",
+    "confidence": 0.94
+  },
+  {
+    "cluster_id": "VNF_FLARE_GUJ_003",
+    "name": "Ankleshwar GIDC Chemical Off-Gas Combustor",
+    "latitude": 21.6280,
+    "longitude": 72.9850,
+    "combustion_temperature_k": 1510.0,
+    "radiant_heat_mw": 14.2,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "intermittent",
+    "region": "Gujarat",
+    "confidence": 0.88
+  },
+  {
+    "cluster_id": "VNF_FLARE_GUJ_004",
+    "name": "Bharuch Refinery Associated Gas Flare",
+    "latitude": 21.7310,
+    "longitude": 72.9920,
+    "combustion_temperature_k": 1590.0,
+    "radiant_heat_mw": 19.8,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "continuous",
+    "region": "Gujarat",
+    "confidence": 0.92
+  },
+  {
+    "cluster_id": "VNF_FLARE_GUJ_005",
+    "name": "Jamnagar Reliance Refinery Flare Envelope 1",
+    "latitude": 22.3520,
+    "longitude": 69.8650,
+    "combustion_temperature_k": 1780.0,
+    "radiant_heat_mw": 48.5,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "continuous",
+    "region": "Gujarat",
+    "confidence": 0.98
+  },
+  {
+    "cluster_id": "VNF_FLARE_MAH_001",
+    "name": "Uran ONGC Gas Processing Plant Flare Terminal",
+    "latitude": 18.8820,
+    "longitude": 72.9450,
+    "combustion_temperature_k": 1690.0,
+    "radiant_heat_mw": 35.0,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "continuous",
+    "region": "Maharashtra",
+    "confidence": 0.96
+  },
+  {
+    "cluster_id": "VNF_FLARE_MAH_002",
+    "name": "Trombay BPCL / HPCL Refinery Flare Stack",
+    "latitude": 19.0120,
+    "longitude": 72.9050,
+    "combustion_temperature_k": 1650.0,
+    "radiant_heat_mw": 26.4,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "continuous",
+    "region": "Maharashtra",
+    "confidence": 0.94
+  },
+  {
+    "cluster_id": "VNF_FLARE_MAH_003",
+    "name": "Rasayani Petrochemicals Offgas Combustion",
+    "latitude": 18.8950,
+    "longitude": 73.1800,
+    "combustion_temperature_k": 1560.0,
+    "radiant_heat_mw": 18.0,
+    "source_catalog": "NOAA_VNF_3.0",
+    "temporal_activity": "intermittent",
+    "region": "Maharashtra",
+    "confidence": 0.90
+  }
+]

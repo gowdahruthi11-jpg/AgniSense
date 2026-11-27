@@ -1,0 +1,1447 @@
+{
+  "candidate_experiment_version": "Phase 7C",
+  "dataset": {
+    "name": "dataset_evaluation_ready_worldcover_reenriched.csv",
+    "sha256": "620730218a8d5fb705e9b7de866de368aee4ad6ef13f44c114ae0f3062661ce5",
+    "records_count": 57,
+    "spatial_groups_count": 21
+  },
+  "provenance_sidecar": "backend/data/training/manifests/worldcover_reenrichment_provenance.json",
+  "representation": "native_categorical (pd.CategoricalDtype, enable_categorical=True)",
+  "seeds_evaluated": [
+    42,
+    123,
+    456,
+    789,
+    2026
+  ],
+  "environment": {
+    "python": "3.14.7",
+    "xgboost": "3.4.1",
+    "scikit_learn": "1.9.1"
+  },
+  "model_classification": "PRELIMINARY RESEARCH / HACKATHON PROTOTYPE (CANDIDATE ONLY)",
+  "isolation_status": "ISOLATED_CANDIDATE (DO NOT DEPLOY TO PRODUCTION)",
+  "primary_binary_robustness": {
+    "experiment_name": "candidate_binary_worldcover_robustness",
+    "total_seeds": 5,
+    "feasible_splits_count": 5,
+    "runs": [
+      {
+        "seed": 42,
+        "train_count": 36,
+        "val_count": 8,
+        "test_count": 13,
+        "train_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_JAMNAGAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "facility_FAC_MAH_URAN",
+          "grid_21.1_72.7",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_73.0",
+          "grid_21.7_73.2",
+          "grid_21.8_86.3",
+          "grid_21.9_86.4"
+        ],
+        "test_groups": [
+          "facility_FAC_ODI_TALCHER",
+          "grid_21.7_72.6",
+          "grid_21.7_73.5"
+        ],
+        "support": {
+          "train_pos": 16,
+          "train_neg": 20,
+          "test_pos": 4,
+          "test_neg": 9,
+          "test_total": 13
+        },
+        "status": "FEASIBLE",
+        "xgb_metrics": {
+          "accuracy": 0.9231,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              9,
+              0
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 13,
+            "GAS_FLARE": 4,
+            "NON_FLARE": 9
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals"
+        },
+        "baseline_metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": null,
+          "pr_auc": null,
+          "confusion_matrix": [
+            [
+              9,
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 13,
+            "GAS_FLARE": 4,
+            "NON_FLARE": 9
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals",
+          "baseline_name": "Deterministic_Physical_Planck_Heuristic",
+          "rule_description": "daynight==1 AND facility_distance_km<=1.0 AND bright_ti4>=350.0K"
+        },
+        "feature_importance_gain": {
+          "latitude": 0.2484583854675293,
+          "longitude": 5.976694583892822,
+          "frp": 1.5196213722229004,
+          "bright_t31": 4.774398326873779,
+          "bright_differential": 4.031453609466553,
+          "facility_distance_km": 2.9381003379821777,
+          "land_cover_code": 2.635892629623413
+        },
+        "feature_importance_weight": {
+          "latitude": 1.0,
+          "longitude": 5.0,
+          "frp": 3.0,
+          "bright_t31": 17.0,
+          "bright_differential": 16.0,
+          "facility_distance_km": 22.0,
+          "land_cover_code": 3.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 2.635892629623413,
+        "worldcover_weight": 3.0
+      },
+      {
+        "seed": 123,
+        "train_count": 44,
+        "val_count": 7,
+        "test_count": 6,
+        "train_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_HAZIRA",
+          "facility_FAC_GUJ_JAMNAGAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "grid_21.1_72.7",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_72.6",
+          "grid_21.7_73.2",
+          "grid_21.7_73.5",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_MAH_URAN",
+          "grid_21.9_86.4",
+          "grid_22.4_78.2"
+        ],
+        "support": {
+          "train_pos": 20,
+          "train_neg": 24,
+          "test_pos": 3,
+          "test_neg": 3,
+          "test_total": 6
+        },
+        "status": "FEASIBLE",
+        "xgb_metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 6,
+            "GAS_FLARE": 3,
+            "NON_FLARE": 3
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals"
+        },
+        "baseline_metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": null,
+          "pr_auc": null,
+          "confusion_matrix": [
+            [
+              3,
+              0
+            ],
+            [
+              0,
+              3
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 6,
+            "GAS_FLARE": 3,
+            "NON_FLARE": 3
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals",
+          "baseline_name": "Deterministic_Physical_Planck_Heuristic",
+          "rule_description": "daynight==1 AND facility_distance_km<=1.0 AND bright_ti4>=350.0K"
+        },
+        "feature_importance_gain": {
+          "latitude": 4.4457173347473145,
+          "longitude": 3.7536301612854004,
+          "frp": 4.662940502166748,
+          "bright_t31": 5.50300407409668,
+          "bright_differential": 3.4678547382354736,
+          "daynight_encoded": 4.554433345794678,
+          "facility_distance_km": 4.285827159881592,
+          "land_cover_code": 1.9169996976852417
+        },
+        "feature_importance_weight": {
+          "latitude": 3.0,
+          "longitude": 13.0,
+          "frp": 3.0,
+          "bright_t31": 18.0,
+          "bright_differential": 10.0,
+          "daynight_encoded": 1.0,
+          "facility_distance_km": 22.0,
+          "land_cover_code": 2.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 1.9169996976852417,
+        "worldcover_weight": 2.0
+      },
+      {
+        "seed": 456,
+        "train_count": 39,
+        "val_count": 9,
+        "test_count": 9,
+        "train_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_HAZIRA",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "grid_21.1_72.7",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_72.6",
+          "grid_21.7_73.0",
+          "grid_21.8_86.3",
+          "grid_22.4_78.2",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_GUJ_JAMNAGAR",
+          "grid_21.7_73.2",
+          "grid_21.7_73.5"
+        ],
+        "support": {
+          "train_pos": 18,
+          "train_neg": 21,
+          "test_pos": 4,
+          "test_neg": 5,
+          "test_total": 9
+        },
+        "status": "FEASIBLE",
+        "xgb_metrics": {
+          "accuracy": 0.5556,
+          "precision": 0.5,
+          "recall": 0.25,
+          "f1": 0.3333,
+          "roc_auc": 0.6,
+          "pr_auc": 0.6607,
+          "confusion_matrix": [
+            [
+              4,
+              1
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 9,
+            "GAS_FLARE": 4,
+            "NON_FLARE": 5
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals"
+        },
+        "baseline_metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": null,
+          "pr_auc": null,
+          "confusion_matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              4
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 9,
+            "GAS_FLARE": 4,
+            "NON_FLARE": 5
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals",
+          "baseline_name": "Deterministic_Physical_Planck_Heuristic",
+          "rule_description": "daynight==1 AND facility_distance_km<=1.0 AND bright_ti4>=350.0K"
+        },
+        "feature_importance_gain": {
+          "latitude": 4.155111312866211,
+          "longitude": 4.8299689292907715,
+          "frp": 5.257805347442627,
+          "bright_ti4": 0.6381871104240417,
+          "bright_t31": 6.77435302734375,
+          "bright_differential": 5.438379764556885,
+          "facility_distance_km": 1.7944817543029785
+        },
+        "feature_importance_weight": {
+          "latitude": 2.0,
+          "longitude": 3.0,
+          "frp": 4.0,
+          "bright_ti4": 2.0,
+          "bright_t31": 27.0,
+          "bright_differential": 3.0,
+          "facility_distance_km": 1.0
+        },
+        "worldcover_used_in_splits": false,
+        "worldcover_gain": 0.0,
+        "worldcover_weight": 0
+      },
+      {
+        "seed": 789,
+        "train_count": 44,
+        "val_count": 6,
+        "test_count": 7,
+        "train_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_HAZIRA",
+          "facility_FAC_GUJ_JAMNAGAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_TROMBAY",
+          "facility_FAC_MAH_URAN",
+          "facility_FAC_ODI_TALCHER",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_72.6",
+          "grid_21.7_73.0",
+          "grid_21.8_86.3",
+          "grid_22.4_78.2",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_MAH_RASAYANI",
+          "grid_21.7_73.5",
+          "grid_21.9_86.4"
+        ],
+        "support": {
+          "train_pos": 21,
+          "train_neg": 23,
+          "test_pos": 2,
+          "test_neg": 5,
+          "test_total": 7
+        },
+        "status": "FEASIBLE",
+        "xgb_metrics": {
+          "accuracy": 0.7143,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 7,
+            "GAS_FLARE": 2,
+            "NON_FLARE": 5
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals"
+        },
+        "baseline_metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": null,
+          "pr_auc": null,
+          "confusion_matrix": [
+            [
+              5,
+              0
+            ],
+            [
+              0,
+              2
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 7,
+            "GAS_FLARE": 2,
+            "NON_FLARE": 5
+          },
+          "statistical_stability_note": "Small sample size: metrics have wide confidence intervals",
+          "baseline_name": "Deterministic_Physical_Planck_Heuristic",
+          "rule_description": "daynight==1 AND facility_distance_km<=1.0 AND bright_ti4>=350.0K"
+        },
+        "feature_importance_gain": {
+          "latitude": 0.6014677286148071,
+          "longitude": 6.3422160148620605,
+          "frp": 3.5190141201019287,
+          "bright_ti4": 2.6197216510772705,
+          "bright_t31": 5.184065818786621,
+          "bright_differential": 4.663835525512695,
+          "facility_distance_km": 2.2317256927490234,
+          "land_cover_code": 1.6111377477645874
+        },
+        "feature_importance_weight": {
+          "latitude": 2.0,
+          "longitude": 19.0,
+          "frp": 3.0,
+          "bright_ti4": 3.0,
+          "bright_t31": 21.0,
+          "bright_differential": 4.0,
+          "facility_distance_km": 6.0,
+          "land_cover_code": 8.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 1.6111377477645874,
+        "worldcover_weight": 8.0
+      },
+      {
+        "seed": 2026,
+        "train_count": 36,
+        "val_count": 9,
+        "test_count": 12,
+        "train_groups": [
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "facility_FAC_MAH_URAN",
+          "grid_21.1_72.7",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_72.6",
+          "grid_21.7_73.0",
+          "grid_21.7_73.2",
+          "grid_21.8_86.3",
+          "grid_21.9_86.4",
+          "grid_22.4_78.2",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_HAZIRA",
+          "facility_FAC_ODI_TALCHER"
+        ],
+        "support": {
+          "train_pos": 16,
+          "train_neg": 20,
+          "test_pos": 5,
+          "test_neg": 7,
+          "test_total": 12
+        },
+        "status": "FEASIBLE",
+        "xgb_metrics": {
+          "accuracy": 0.8333,
+          "precision": 0.7143,
+          "recall": 1.0,
+          "f1": 0.8333,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "confusion_matrix": [
+            [
+              5,
+              2
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 12,
+            "GAS_FLARE": 5,
+            "NON_FLARE": 7
+          },
+          "statistical_stability_note": "Robust sample balance"
+        },
+        "baseline_metrics": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "roc_auc": null,
+          "pr_auc": null,
+          "confusion_matrix": [
+            [
+              7,
+              0
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "confusion_matrix_labels": [
+            "NON_FLARE",
+            "GAS_FLARE"
+          ],
+          "support": {
+            "total": 12,
+            "GAS_FLARE": 5,
+            "NON_FLARE": 7
+          },
+          "statistical_stability_note": "Robust sample balance",
+          "baseline_name": "Deterministic_Physical_Planck_Heuristic",
+          "rule_description": "daynight==1 AND facility_distance_km<=1.0 AND bright_ti4>=350.0K"
+        },
+        "feature_importance_gain": {
+          "latitude": 5.058747291564941,
+          "longitude": 2.917031764984131,
+          "frp": 7.429044246673584,
+          "bright_t31": 6.1792802810668945,
+          "bright_differential": 2.2844083309173584,
+          "facility_distance_km": 2.9982199668884277,
+          "land_cover_code": 2.934561252593994
+        },
+        "feature_importance_weight": {
+          "latitude": 2.0,
+          "longitude": 4.0,
+          "frp": 5.0,
+          "bright_t31": 23.0,
+          "bright_differential": 7.0,
+          "facility_distance_km": 9.0,
+          "land_cover_code": 4.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 2.934561252593994,
+        "worldcover_weight": 4.0
+      }
+    ],
+    "aggregate_xgb_metrics": {
+      "accuracy": {
+        "count": 5,
+        "mean": 0.8053,
+        "std": 0.1755,
+        "min": 0.5556,
+        "max": 1.0
+      },
+      "precision": {
+        "count": 5,
+        "mean": 0.6429,
+        "std": 0.4165,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "recall": {
+        "count": 5,
+        "mean": 0.6,
+        "std": 0.4541,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "f1": {
+        "count": 5,
+        "mean": 0.6047,
+        "std": 0.4218,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "roc_auc": {
+        "count": 5,
+        "mean": 0.92,
+        "std": 0.1789,
+        "min": 0.6,
+        "max": 1.0
+      },
+      "pr_auc": {
+        "count": 5,
+        "mean": 0.9321,
+        "std": 0.1517,
+        "min": 0.6607,
+        "max": 1.0
+      }
+    },
+    "aggregate_baseline_metrics": {
+      "accuracy": {
+        "count": 5,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "precision": {
+        "count": 5,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "recall": {
+        "count": 5,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "f1": {
+        "count": 5,
+        "mean": 1.0,
+        "std": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      }
+    },
+    "worldcover_feature_analysis": {
+      "feature": "land_cover_code",
+      "feasible_seeds_count": 5,
+      "seeds_with_worldcover_splits": [
+        42,
+        123,
+        789,
+        2026
+      ],
+      "split_utilization_rate": 0.8,
+      "mean_gain": 1.8197182655334472,
+      "max_gain": 2.934561252593994,
+      "mean_weight": 3.4
+    }
+  },
+  "secondary_4class_robustness": {
+    "experiment_name": "candidate_multiclass_worldcover_robustness",
+    "classes": [
+      "GAS_FLARE",
+      "MINING",
+      "WILDFIRE",
+      "INDUSTRIAL_FIRE"
+    ],
+    "total_seeds": 5,
+    "feasible_splits_count": 5,
+    "runs": [
+      {
+        "seed": 42,
+        "train_count": 33,
+        "val_count": 12,
+        "test_count": 12,
+        "train_groups": [
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_GUJ_JAMNAGAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "facility_FAC_MAH_URAN",
+          "grid_21.1_72.7",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_73.0",
+          "grid_21.7_73.2",
+          "grid_21.8_86.3",
+          "grid_21.9_86.4",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_DAHEJ",
+          "grid_21.7_72.6",
+          "grid_22.4_78.2"
+        ],
+        "train_support": {
+          "GAS_FLARE": 16,
+          "MINING": 8,
+          "WILDFIRE": 5,
+          "INDUSTRIAL_FIRE": 4
+        },
+        "test_support": {
+          "GAS_FLARE": 4,
+          "MINING": 3,
+          "WILDFIRE": 1,
+          "INDUSTRIAL_FIRE": 4
+        },
+        "status": "FEASIBLE",
+        "metrics": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "per_class": {
+            "GAS_FLARE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 4
+            },
+            "MINING": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 3
+            },
+            "WILDFIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "INDUSTRIAL_FIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 4
+            }
+          },
+          "confusion_matrix": [
+            [
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              4
+            ]
+          ],
+          "class_labels": [
+            "GAS_FLARE",
+            "MINING",
+            "WILDFIRE",
+            "INDUSTRIAL_FIRE"
+          ],
+          "total_support": 12
+        },
+        "feature_importance_gain": {
+          "latitude": 0.36221179366111755,
+          "longitude": 0.9530977606773376,
+          "frp": 2.679776430130005,
+          "bright_ti4": 0.6196852922439575,
+          "bright_t31": 2.1674723625183105,
+          "bright_differential": 2.922619581222534,
+          "facility_distance_km": 2.360269784927368,
+          "is_within_facility": 2.334632396697998,
+          "night_ratio": 3.5633621215820312
+        },
+        "feature_importance_weight": {
+          "latitude": 7.0,
+          "longitude": 27.0,
+          "frp": 31.0,
+          "bright_ti4": 2.0,
+          "bright_t31": 60.0,
+          "bright_differential": 54.0,
+          "facility_distance_km": 22.0,
+          "is_within_facility": 2.0,
+          "night_ratio": 1.0
+        },
+        "worldcover_used_in_splits": false,
+        "worldcover_gain": 0.0,
+        "worldcover_weight": 0
+      },
+      {
+        "seed": 123,
+        "train_count": 41,
+        "val_count": 8,
+        "test_count": 8,
+        "train_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_HAZIRA",
+          "facility_FAC_GUJ_JAMNAGAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "grid_21.1_72.7",
+          "grid_21.7_72.6",
+          "grid_21.7_73.2",
+          "grid_21.7_73.5",
+          "grid_21.8_86.3",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_MAH_URAN",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_22.4_78.2"
+        ],
+        "train_support": {
+          "GAS_FLARE": 20,
+          "MINING": 9,
+          "WILDFIRE": 6,
+          "INDUSTRIAL_FIRE": 6
+        },
+        "test_support": {
+          "GAS_FLARE": 3,
+          "MINING": 2,
+          "WILDFIRE": 1,
+          "INDUSTRIAL_FIRE": 2
+        },
+        "status": "FEASIBLE",
+        "metrics": {
+          "accuracy": 0.75,
+          "macro_f1": 0.6875,
+          "weighted_f1": 0.6562,
+          "per_class": {
+            "GAS_FLARE": {
+              "precision": 0.6,
+              "recall": 1.0,
+              "f1": 0.75,
+              "support": 3
+            },
+            "MINING": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            "WILDFIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 1
+            },
+            "INDUSTRIAL_FIRE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            }
+          },
+          "confusion_matrix": [
+            [
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "class_labels": [
+            "GAS_FLARE",
+            "MINING",
+            "WILDFIRE",
+            "INDUSTRIAL_FIRE"
+          ],
+          "total_support": 8
+        },
+        "feature_importance_gain": {
+          "latitude": 0.5849555730819702,
+          "longitude": 1.6175957918167114,
+          "frp": 4.340038299560547,
+          "bright_ti4": 1.4556041955947876,
+          "bright_t31": 3.2543768882751465,
+          "bright_differential": 3.3496689796447754,
+          "facility_distance_km": 0.8410133123397827,
+          "land_cover_code": 0.04305170476436615
+        },
+        "feature_importance_weight": {
+          "latitude": 7.0,
+          "longitude": 28.0,
+          "frp": 32.0,
+          "bright_ti4": 10.0,
+          "bright_t31": 62.0,
+          "bright_differential": 51.0,
+          "facility_distance_km": 15.0,
+          "land_cover_code": 2.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 0.04305170476436615,
+        "worldcover_weight": 2.0
+      },
+      {
+        "seed": 456,
+        "train_count": 37,
+        "val_count": 8,
+        "test_count": 12,
+        "train_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_GUJ_HAZIRA",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "grid_21.1_72.7",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_72.6",
+          "grid_21.7_73.0",
+          "grid_21.8_86.3",
+          "grid_22.4_78.2",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_JAMNAGAR",
+          "facility_FAC_ODI_TALCHER",
+          "grid_21.9_86.4"
+        ],
+        "train_support": {
+          "GAS_FLARE": 18,
+          "MINING": 9,
+          "WILDFIRE": 4,
+          "INDUSTRIAL_FIRE": 6
+        },
+        "test_support": {
+          "GAS_FLARE": 4,
+          "MINING": 4,
+          "WILDFIRE": 2,
+          "INDUSTRIAL_FIRE": 2
+        },
+        "status": "FEASIBLE",
+        "metrics": {
+          "accuracy": 0.75,
+          "macro_f1": 0.7429,
+          "weighted_f1": 0.7286,
+          "per_class": {
+            "GAS_FLARE": {
+              "precision": 1.0,
+              "recall": 0.25,
+              "f1": 0.4,
+              "support": 4
+            },
+            "MINING": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 4
+            },
+            "WILDFIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            "INDUSTRIAL_FIRE": {
+              "precision": 0.4,
+              "recall": 1.0,
+              "f1": 0.5714,
+              "support": 2
+            }
+          },
+          "confusion_matrix": [
+            [
+              1,
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "class_labels": [
+            "GAS_FLARE",
+            "MINING",
+            "WILDFIRE",
+            "INDUSTRIAL_FIRE"
+          ],
+          "total_support": 12
+        },
+        "feature_importance_gain": {
+          "latitude": 1.5871050357818604,
+          "longitude": 1.3432399034500122,
+          "frp": 2.7285284996032715,
+          "bright_ti4": 1.234053611755371,
+          "bright_t31": 3.3765339851379395,
+          "bright_differential": 2.4154059886932373,
+          "facility_distance_km": 0.6233187317848206,
+          "land_cover_code": 0.32477205991744995
+        },
+        "feature_importance_weight": {
+          "latitude": 2.0,
+          "longitude": 16.0,
+          "frp": 23.0,
+          "bright_ti4": 8.0,
+          "bright_t31": 90.0,
+          "bright_differential": 47.0,
+          "facility_distance_km": 5.0,
+          "land_cover_code": 4.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 0.32477205991744995,
+        "worldcover_weight": 4.0
+      },
+      {
+        "seed": 789,
+        "train_count": 40,
+        "val_count": 6,
+        "test_count": 11,
+        "train_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_HAZIRA",
+          "facility_FAC_GUJ_JAMNAGAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_TROMBAY",
+          "facility_FAC_MAH_URAN",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_72.6",
+          "grid_21.7_73.0",
+          "grid_21.8_86.3",
+          "grid_22.4_78.2",
+          "grid_22.5_78.3"
+        ],
+        "test_groups": [
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_ODI_TALCHER",
+          "grid_21.1_72.7",
+          "grid_21.7_73.5"
+        ],
+        "train_support": {
+          "GAS_FLARE": 21,
+          "MINING": 9,
+          "WILDFIRE": 4,
+          "INDUSTRIAL_FIRE": 6
+        },
+        "test_support": {
+          "GAS_FLARE": 2,
+          "MINING": 4,
+          "WILDFIRE": 3,
+          "INDUSTRIAL_FIRE": 2
+        },
+        "status": "FEASIBLE",
+        "metrics": {
+          "accuracy": 0.8182,
+          "macro_f1": 0.7,
+          "weighted_f1": 0.7455,
+          "per_class": {
+            "GAS_FLARE": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 2
+            },
+            "MINING": {
+              "precision": 0.6667,
+              "recall": 1.0,
+              "f1": 0.8,
+              "support": 4
+            },
+            "WILDFIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 3
+            },
+            "INDUSTRIAL_FIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            }
+          },
+          "confusion_matrix": [
+            [
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "class_labels": [
+            "GAS_FLARE",
+            "MINING",
+            "WILDFIRE",
+            "INDUSTRIAL_FIRE"
+          ],
+          "total_support": 11
+        },
+        "feature_importance_gain": {
+          "latitude": 0.5650907754898071,
+          "longitude": 1.2518070936203003,
+          "frp": 2.816908836364746,
+          "bright_ti4": 3.422703266143799,
+          "bright_t31": 3.4235026836395264,
+          "bright_differential": 3.19809889793396,
+          "daynight_encoded": 0.7915136218070984,
+          "facility_distance_km": 0.9998555779457092,
+          "night_ratio": 0.8730511665344238,
+          "land_cover_code": 0.5612605214118958
+        },
+        "feature_importance_weight": {
+          "latitude": 17.0,
+          "longitude": 29.0,
+          "frp": 37.0,
+          "bright_ti4": 4.0,
+          "bright_t31": 73.0,
+          "bright_differential": 44.0,
+          "daynight_encoded": 1.0,
+          "facility_distance_km": 8.0,
+          "night_ratio": 1.0,
+          "land_cover_code": 7.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 0.5612605214118958,
+        "worldcover_weight": 7.0
+      },
+      {
+        "seed": 2026,
+        "train_count": 34,
+        "val_count": 11,
+        "test_count": 12,
+        "train_groups": [
+          "facility_FAC_GUJ_ANKLESHWAR",
+          "facility_FAC_JHK_JHARIA",
+          "facility_FAC_MAH_RASAYANI",
+          "facility_FAC_MAH_TROMBAY",
+          "facility_FAC_MAH_URAN",
+          "grid_21.1_72.7",
+          "grid_21.4_73.1",
+          "grid_21.5_73.0",
+          "grid_21.7_72.6",
+          "grid_21.7_73.0",
+          "grid_21.7_73.2",
+          "grid_21.8_86.3",
+          "grid_21.9_86.4",
+          "grid_22.4_78.2"
+        ],
+        "test_groups": [
+          "facility_FAC_CHH_KORBA",
+          "facility_FAC_GUJ_DAHEJ",
+          "facility_FAC_GUJ_HAZIRA",
+          "grid_22.5_78.3"
+        ],
+        "train_support": {
+          "GAS_FLARE": 16,
+          "MINING": 8,
+          "WILDFIRE": 4,
+          "INDUSTRIAL_FIRE": 6
+        },
+        "test_support": {
+          "GAS_FLARE": 5,
+          "MINING": 3,
+          "WILDFIRE": 2,
+          "INDUSTRIAL_FIRE": 2
+        },
+        "status": "FEASIBLE",
+        "metrics": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "weighted_f1": 1.0,
+          "per_class": {
+            "GAS_FLARE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 5
+            },
+            "MINING": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 3
+            },
+            "WILDFIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            },
+            "INDUSTRIAL_FIRE": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0,
+              "support": 2
+            }
+          },
+          "confusion_matrix": [
+            [
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              2
+            ]
+          ],
+          "class_labels": [
+            "GAS_FLARE",
+            "MINING",
+            "WILDFIRE",
+            "INDUSTRIAL_FIRE"
+          ],
+          "total_support": 12
+        },
+        "feature_importance_gain": {
+          "latitude": 0.5906479358673096,
+          "longitude": 1.3462189435958862,
+          "frp": 2.6051061153411865,
+          "bright_ti4": 5.3588948249816895,
+          "bright_t31": 2.7744288444519043,
+          "bright_differential": 2.9599106311798096,
+          "confidence_encoded": 0.0021067261695861816,
+          "facility_distance_km": 1.2100831270217896,
+          "land_cover_code": 0.9278714656829834
+        },
+        "feature_importance_weight": {
+          "latitude": 6.0,
+          "longitude": 11.0,
+          "frp": 22.0,
+          "bright_ti4": 3.0,
+          "bright_t31": 77.0,
+          "bright_differential": 47.0,
+          "confidence_encoded": 1.0,
+          "facility_distance_km": 16.0,
+          "land_cover_code": 9.0
+        },
+        "worldcover_used_in_splits": true,
+        "worldcover_gain": 0.9278714656829834,
+        "worldcover_weight": 9.0
+      }
+    ],
+    "aggregate_metrics": {
+      "accuracy": {
+        "count": 5,
+        "mean": 0.8636,
+        "std": 0.1276,
+        "min": 0.75,
+        "max": 1.0
+      },
+      "macro_f1": {
+        "count": 5,
+        "mean": 0.8261,
+        "std": 0.1601,
+        "min": 0.6875,
+        "max": 1.0
+      },
+      "weighted_f1": {
+        "count": 5,
+        "mean": 0.8261,
+        "std": 0.1623,
+        "min": 0.6562,
+        "max": 1.0
+      }
+    },
+    "worldcover_feature_analysis": {
+      "feature": "land_cover_code",
+      "feasible_seeds_count": 5,
+      "seeds_with_worldcover_splits": [
+        123,
+        456,
+        789,
+        2026
+      ],
+      "split_utilization_rate": 0.8,
+      "mean_gain": 0.37139115035533904,
+      "max_gain": 0.9278714656829834,
+      "mean_weight": 4.4
+    }
+  },
+  "comparative_summary": {
+    "binary_mean_f1": {
+      "frozen": 0.6199,
+      "candidate": 0.6047,
+      "heuristic": 1.0
+    },
+    "binary_mean_accuracy": {
+      "frozen": 0.8219,
+      "candidate": 0.8053,
+      "heuristic": 1.0
+    },
+    "multiclass_mean_macro_f1": {
+      "frozen": 0.8261,
+      "candidate": 0.8261
+    },
+    "multiclass_mean_accuracy": {
+      "frozen": 0.8636,
+      "candidate": 0.8636
+    },
+    "worldcover_split_utilization": {
+      "binary": {
+        "feature": "land_cover_code",
+        "feasible_seeds_count": 5,
+        "seeds_with_worldcover_splits": [
+          42,
+          123,
+          789,
+          2026
+        ],
+        "split_utilization_rate": 0.8,
+        "mean_gain": 1.8197182655334472,
+        "max_gain": 2.934561252593994,
+        "mean_weight": 3.4
+      },
+      "multiclass": {
+        "feature": "land_cover_code",
+        "feasible_seeds_count": 5,
+        "seeds_with_worldcover_splits": [
+          123,
+          456,
+          789,
+          2026
+        ],
+        "split_utilization_rate": 0.8,
+        "mean_gain": 0.37139115035533904,
+        "max_gain": 0.9278714656829834,
+        "mean_weight": 4.4
+      }
+    }
+  }
+}

@@ -1,0 +1,175 @@
+/* AgniSense AI — Phase 9 Tactical Map Styles */
+
+/* ── Leaflet container ──────────────────────────────────────── */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  background: #060c17 !important;
+  font-family: var(--font-sans) !important;
+}
+
+/* ── Thermal Marker ─────────────────────────────────────────── */
+.agnisense-thermal-marker {
+  position: relative;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.18s ease;
+  cursor: pointer;
+}
+
+.agnisense-thermal-marker:hover {
+  transform: scale(1.45);
+  z-index: 9999 !important;
+}
+
+.marker-inner {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.marker-pulse {
+  position: absolute;
+  top: -5px; left: -5px; right: -5px; bottom: -5px;
+  border-radius: 50%;
+  animation: marker-pulse-anim 2s infinite ease-out;
+  pointer-events: none;
+  opacity: 0.4;
+}
+
+@keyframes marker-pulse-anim {
+  0%   { transform: scale(0.85); opacity: 0.6; }
+  70%  { transform: scale(2.4);  opacity: 0; }
+  100% { transform: scale(2.4);  opacity: 0; }
+}
+
+/* ── Facility Diamond Marker ────────────────────────────────── */
+.agnisense-facility-marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.18s ease;
+}
+
+.agnisense-facility-marker:hover {
+  transform: scale(1.35);
+  z-index: 9998 !important;
+}
+
+.facility-diamond {
+  width: 16px;
+  height: 16px;
+  background: rgba(7, 16, 31, 0.9);
+  border: 2px solid #0891b2;
+  transform: rotate(45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 8px rgba(8, 145, 178, 0.4);
+  border-radius: 2px;
+}
+
+.facility-diamond-inner {
+  width: 5px;
+  height: 5px;
+  background: #0891b2;
+  border-radius: 1px;
+}
+
+/* ── Tactical Dark Popup ────────────────────────────────────── */
+.leaflet-popup-content-wrapper {
+  background: var(--bg-elevated) !important;
+  color: var(--text-main) !important;
+  border: 1px solid rgba(0, 212, 255, 0.2) !important;
+  border-radius: 3px !important;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.7), 0 0 0 1px rgba(0,212,255,0.06) !important;
+  padding: 0 !important;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  line-height: 1.45 !important;
+}
+
+.leaflet-popup-tip-container { display: none; }
+
+.leaflet-popup-close-button {
+  color: var(--text-muted) !important;
+  font-size: 16px !important;
+  padding: 4px 6px !important;
+  right: 2px !important;
+  top: 2px !important;
+}
+
+.leaflet-popup-close-button:hover {
+  color: var(--text-main) !important;
+  background: none !important;
+}
+
+/* ── Zoom Controls — Dark Tactical ─────────────────────────── */
+.leaflet-bar {
+  border: 1px solid rgba(0,212,255,0.15) !important;
+  border-radius: 3px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.5) !important;
+}
+
+.leaflet-bar a {
+  background-color: rgba(7, 16, 31, 0.9) !important;
+  color: var(--text-secondary) !important;
+  border-bottom: 1px solid rgba(0,212,255,0.08) !important;
+  transition: all var(--trans-fast);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 26px !important;
+  width: 26px !important;
+  height: 26px !important;
+}
+
+.leaflet-bar a:hover {
+  background-color: rgba(0,212,255,0.1) !important;
+  color: var(--brand-cyan-light) !important;
+}
+
+/* ── Attribution ────────────────────────────────────────────── */
+.leaflet-control-attribution {
+  background: rgba(3, 8, 18, 0.82) !important;
+  color: #374151 !important;
+  font-size: 9px !important;
+  border-top-left-radius: 3px;
+  backdrop-filter: blur(4px);
+  border-top: 1px solid rgba(0,212,255,0.06) !important;
+}
+
+.leaflet-control-attribution a {
+  color: #4b5563 !important;
+  text-decoration: none;
+}
+
+/* ── Layer Control ──────────────────────────────────────────── */
+.leaflet-control-layers {
+  background: rgba(7, 16, 31, 0.95) !important;
+  border: 1px solid rgba(0,212,255,0.15) !important;
+  border-radius: 3px !important;
+  color: var(--text-main) !important;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.6) !important;
+}
+
+.leaflet-control-layers-expanded {
+  padding: 8px 12px;
+  font-size: 11px;
+}
+
+/* ── Scale Bar ──────────────────────────────────────────────── */
+.leaflet-control-scale-line {
+  border: 1px solid rgba(0,212,255,0.3) !important;
+  border-top: none !important;
+  color: var(--text-muted) !important;
+  background: rgba(3, 8, 18, 0.7) !important;
+  font-size: 9px !important;
+}

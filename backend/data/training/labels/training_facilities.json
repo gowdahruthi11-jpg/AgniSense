@@ -1,0 +1,92 @@
+[
+  {
+    "id": "FAC_GUJ_DAHEJ",
+    "name": "Dahej Petrochemical Complex",
+    "latitude": 21.7120,
+    "longitude": 72.5800,
+    "region": "Gujarat",
+    "facility_type": "PETROCHEMICAL",
+    "baseline_frp": 28.5
+  },
+  {
+    "id": "FAC_GUJ_HAZIRA",
+    "name": "Hazira LNG & Refinery Complex",
+    "latitude": 21.1180,
+    "longitude": 72.6450,
+    "region": "Gujarat",
+    "facility_type": "REFINERY_LNG",
+    "baseline_frp": 34.0
+  },
+  {
+    "id": "FAC_GUJ_ANKLESHWAR",
+    "name": "Ankleshwar GIDC Chemical Cluster",
+    "latitude": 21.6280,
+    "longitude": 72.9850,
+    "region": "Gujarat",
+    "facility_type": "CHEMICAL_CLUSTER",
+    "baseline_frp": 15.0
+  },
+  {
+    "id": "FAC_GUJ_JAMNAGAR",
+    "name": "Jamnagar Reliance Refinery Complex",
+    "latitude": 22.3520,
+    "longitude": 69.8650,
+    "region": "Gujarat",
+    "facility_type": "MEGA_REFINERY",
+    "baseline_frp": 45.0
+  },
+  {
+    "id": "FAC_MAH_URAN",
+    "name": "Uran ONGC Gas Processing Plant",
+    "latitude": 18.8820,
+    "longitude": 72.9450,
+    "region": "Maharashtra",
+    "facility_type": "GAS_PROCESSING",
+    "baseline_frp": 32.0
+  },
+  {
+    "id": "FAC_MAH_TROMBAY",
+    "name": "Trombay Refinery Terminal",
+    "latitude": 19.0120,
+    "longitude": 72.9050,
+    "region": "Maharashtra",
+    "facility_type": "REFINERY",
+    "baseline_frp": 25.0
+  },
+  {
+    "id": "FAC_MAH_RASAYANI",
+    "name": "Rasayani Chemical Industrial Zone",
+    "latitude": 18.8950,
+    "longitude": 73.1800,
+    "region": "Maharashtra",
+    "facility_type": "CHEMICAL_ZONE",
+    "baseline_frp": 16.0
+  },
+  {
+    "id": "FAC_ODI_TALCHER",
+    "name": "Talcher Industrial & Mining Corridor",
+    "latitude": 20.9520,
+    "longitude": 85.2150,
+    "region": "Odisha",
+    "facility_type": "MINING_POWER",
+    "baseline_frp": 20.0
+  },
+  {
+    "id": "FAC_JHK_JHARIA",
+    "name": "Jharia Coal Basin Processing Complex",
+    "latitude": 23.7510,
+    "longitude": 86.4150,
+    "region": "Jharkhand",
+    "facility_type": "COAL_MINING",
+    "baseline_frp": 24.0
+  },
+  {
+    "id": "FAC_CHH_KORBA",
+    "name": "Korba Power & Mining Complex",
+    "latitude": 22.3680,
+    "longitude": 82.7250,
+    "region": "Chhattisgarh",
+    "facility_type": "MINING_POWER",
+    "baseline_frp": 22.0
+  }
+]

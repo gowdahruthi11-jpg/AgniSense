@@ -1,0 +1,87 @@
+{
+  "study_type": "binary_xgboost_global_feature_importance",
+  "ranking_metric": "mean_absolute_shap_value",
+  "model_version": "1.0.0",
+  "dataset_records_analyzed": 57,
+  "ranked_features": [
+    {
+      "rank": 1,
+      "feature": "facility_distance_km",
+      "mean_abs_shap": 0.83347
+    },
+    {
+      "rank": 2,
+      "feature": "bright_t31",
+      "mean_abs_shap": 0.81331
+    },
+    {
+      "rank": 3,
+      "feature": "bright_differential",
+      "mean_abs_shap": 0.64531
+    },
+    {
+      "rank": 4,
+      "feature": "longitude",
+      "mean_abs_shap": 0.30589
+    },
+    {
+      "rank": 5,
+      "feature": "frp",
+      "mean_abs_shap": 0.07545
+    },
+    {
+      "rank": 6,
+      "feature": "latitude",
+      "mean_abs_shap": 0.0196
+    },
+    {
+      "rank": 7,
+      "feature": "bright_ti4",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 8,
+      "feature": "confidence_encoded",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 9,
+      "feature": "daynight_encoded",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 10,
+      "feature": "is_within_facility",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 11,
+      "feature": "persistence_7d",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 12,
+      "feature": "persistence_30d",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 13,
+      "feature": "night_ratio",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 14,
+      "feature": "baseline_deviation",
+      "mean_abs_shap": 0.0
+    },
+    {
+      "rank": 15,
+      "feature": "land_cover_code",
+      "mean_abs_shap": 0.0
+    }
+  ],
+  "interpretability_note": "XGBoost global feature importance reflects how much each feature alters the model's log-odds output on average. This is NOT a ranking of operational risk factors.",
+  "dataset_sha256": "9974914e1875549a1424afd10e402c18d18060ce3fb46c8431bcfb57781536dd",
+  "shap_version": "0.52.0",
+  "xgboost_version": "3.4.1"
+}
